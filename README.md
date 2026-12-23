@@ -25,7 +25,7 @@
 | 17 | 奥利弗·威廉姆森《资本主义经济制度》 | 已蒸馏 12 张 | `books/p017-zi-ben-zhu-yi-jing-ji-zhi-du/` |
 | 18 | 奥利维尔·布兰查德《宏观经济学》 | 待蒸馏 | `books/p018-hong-guan-jing-ji-xue/` |
 | 19 | 保罗·海恩《经济学的思维方式》 | 待蒸馏 | `books/p019-jing-ji-xue-de-si-wei-fang/` |
-| 20 | 保罗·克鲁格曼《国际经济学》 | 待蒸馏 | `books/p020-guo-ji-jing-ji-xue/` |
+| 20 | 保罗·克鲁格曼《国际经济学》 | 已蒸馏 12 张 | `books/p020-guo-ji-jing-ji-xue/` |
 | 21 | 保罗·A.萨缪尔森《经济分析基础》 | 待蒸馏 | `books/p021-jing-ji-fen-xi-ji-chu/` |
 | 22 | 本杰明·格雷厄姆《聪明的投资者》 | 待蒸馏 | `books/p022-cong-ming-de-tou-zi-zhe/` |
 | 23 | 本杰明·格雷厄姆《证券分析》 | 待蒸馏 | `books/p023-zheng-quan-fen-xi/` |
