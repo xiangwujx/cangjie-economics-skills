@@ -57,7 +57,7 @@
 | 49 | 海曼·明斯基《稳定不稳定的经济》 | 已蒸馏 13 张 | `books/p049-wen-ding-bu-wen-ding-de/` |
 | 50 | 卡尔·马克思《资本论》 | 已蒸馏 14 张 | `books/p050-zi-ben-lun/` |
 | 51 | 卡尔·门格尔《国民经济学原理》 | 已蒸馏 14 张 | `books/p051-guo-min-jing-ji-xue-yuan-li/` |
-| 52 | 科林·卡默勒《行为博弈论》 | 待蒸馏 | `books/p052-xing-wei-bo-yi-lun/` |
+| 52 | 科林·卡默勒《行为博弈论》 | 已蒸馏 14 张 | `books/p052-xing-wei-bo-yi-lun/` |
 | 53 | 克努特·维克塞尔《利息与价格》 | 待蒸馏 | `books/p053-li-xi-yu-jia-ge/` |
 | 54 | 肯尼斯·J.阿罗《社会选择与个人价值》 | 待蒸馏 | `books/p054-she-hui-xuan-ze-yu-ge-ren/` |
 | 55 | 拉丰、梯若尔《政府采购与规制中的激励理论》 | 待蒸馏 | `books/p055-zheng-fu-cai-gou-yu-gui-zhi/` |
