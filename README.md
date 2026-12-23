@@ -55,7 +55,7 @@
 | 47 | 哈尔·范里安《微观经济学：现代观点》 | 待蒸馏 | `books/p047-wei-guan-jing-ji-xue-xian/` |
 | 48 | 哈里·M.马科维茨《资产组合选择》 | 已蒸馏 12 张 | `books/p048-zi-chan-zu-he-xuan-ze/` |
 | 49 | 海曼·明斯基《稳定不稳定的经济》 | 已蒸馏 13 张 | `books/p049-wen-ding-bu-wen-ding-de/` |
-| 50 | 卡尔·马克思《资本论》 | 待蒸馏 | `books/p050-zi-ben-lun/` |
+| 50 | 卡尔·马克思《资本论》 | 已蒸馏 14 张 | `books/p050-zi-ben-lun/` |
 | 51 | 卡尔·门格尔《国民经济学原理》 | 待蒸馏 | `books/p051-guo-min-jing-ji-xue-yuan-li/` |
 | 52 | 科林·卡默勒《行为博弈论》 | 待蒸馏 | `books/p052-xing-wei-bo-yi-lun/` |
 | 53 | 克努特·维克塞尔《利息与价格》 | 待蒸馏 | `books/p053-li-xi-yu-jia-ge/` |
