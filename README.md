@@ -61,7 +61,7 @@
 | 53 | 克努特·维克塞尔《利息与价格》 | 已蒸馏 13 张 | `books/p053-li-xi-yu-jia-ge/` |
 | 54 | 肯尼斯·J.阿罗《社会选择与个人价值》 | 已蒸馏 14 张 | `books/p054-she-hui-xuan-ze-yu-ge-ren/` |
 | 55 | 拉丰、梯若尔《政府采购与规制中的激励理论》 | 已蒸馏 15 张 | `books/p055-zheng-fu-cai-gou-yu-gui-zhi/` |
-| 56 | 莱昂内尔·罗宾斯《经济科学的性质和意义》 | 待蒸馏 | `books/p056-jing-ji-ke-xue-de-xing-zhi/` |
+| 56 | 莱昂内尔·罗宾斯《经济科学的性质和意义》 | 已蒸馏 14 张 | `books/p056-jing-ji-ke-xue-de-xing-zhi/` |
 | 57 | 里昂·瓦尔拉斯《纯粹经济学要义》 | 待蒸馏 | `books/p057-chun-cui-jing-ji-xue-yao-yi/` |
 | 58 | 理查德·塞勒《错误的行为》 | 待蒸馏 | `books/p058-cuo-wu-de-xing-wei/` |
 | 59 | 理查德·M.弗兰克尔等《会计经济学》 | 待蒸馏 | `books/p059-kuai-ji-jing-ji-xue/` |
