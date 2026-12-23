@@ -64,7 +64,7 @@
 | 56 | 莱昂内尔·罗宾斯《经济科学的性质和意义》 | 已蒸馏 14 张 | `books/p056-jing-ji-ke-xue-de-xing-zhi/` |
 | 57 | 里昂·瓦尔拉斯《纯粹经济学要义》 | 已蒸馏 14 张 | `books/p057-chun-cui-jing-ji-xue-yao-yi/` |
 | 58 | 理查德·塞勒《错误的行为》 | 已蒸馏 15 张 | `books/p058-cuo-wu-de-xing-wei/` |
-| 59 | 理查德·M.弗兰克尔等《会计经济学》 | 待蒸馏 | `books/p059-kuai-ji-jing-ji-xue/` |
+| 59 | 理查德·M.弗兰克尔等《会计经济学》 | 已蒸馏 13 张 | `books/p059-kuai-ji-jing-ji-xue/` |
 | 60 | 路德维希·冯·米塞斯《经济学的认识论问题》 | 待蒸馏 | `books/p060-jing-ji-xue-de-ren-shi-lun/` |
 | 61 | 路德维希·冯·米塞斯《人的行为》 | 待蒸馏 | `books/p061-ren-de-xing-wei/` |
 | 62 | 罗伯特·默顿《连续时间金融》 | 待蒸馏 | `books/p062-lian-xu-shi-jian-jin-rong/` |
