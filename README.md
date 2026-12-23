@@ -46,7 +46,7 @@
 | 38 | 弗里德里希·奥古斯特·冯·哈耶克《自由秩序原理》 | 待蒸馏 | `books/p038-zi-you-zhi-xu-yuan-li/` |
 | 39 | 弗里德里希·李斯特《政治经济学的国民体系》 | 待蒸馏 | `books/p039-zheng-zhi-jing-ji-xue-de/` |
 | 40 | 弗鲁博顿+芮切特《新制度经济学》 | 待蒸馏 | `books/p040-xin-zhi-du-jing-ji-xue/` |
-| 41 | 弗农·史密斯《实验经济学》 | 待蒸馏 | `books/p041-shi-yan-jing-ji-xue/` |
+| 41 | 弗农·史密斯《实验经济学》 | 已蒸馏 11 张 | `books/p041-shi-yan-jing-ji-xue/` |
 | 42 | 富兰克·H·奈特《风险、不确定性与利润》 | 待蒸馏 | `books/p042-feng-xian-bu-que-ding-xing/` |
 | 43 | 冈纳·缪尔达尔《货币均衡论》 | 待蒸馏 | `books/p043-huo-bi-jun-heng-lun/` |
 | 44 | 古斯塔夫·卡塞尔《社会经济学理论》 | 待蒸馏 | `books/p044-she-hui-jing-ji-xue-li-lun/` |
