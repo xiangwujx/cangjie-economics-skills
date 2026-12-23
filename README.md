@@ -21,7 +21,7 @@
 | 13 | 埃里克·乔根森《纳瓦尔宝典》 | 已蒸馏 11 张 | `books/p013-na-wa-er-bao-dian/` |
 | 14 | 艾伯特·赫希曼《经济发展战略》 | 待蒸馏 | `books/p014-jing-ji-fa-zhan-zhan-lve/` |
 | 15 | 安德烈·施莱弗《并非有效的市场》 | 待蒸馏 | `books/p015-bing-fei-you-xiao-de-shi/` |
-| 16 | 奥利弗·威廉姆森《市场与层级》 | 待蒸馏 | `books/p016-shi-chang-yu-ceng-ji/` |
+| 16 | 奥利弗·威廉姆森《市场与层级》 | 已蒸馏 11 张 | `books/p016-shi-chang-yu-ceng-ji/` |
 | 17 | 奥利弗·威廉姆森《资本主义经济制度》 | 待蒸馏 | `books/p017-zi-ben-zhu-yi-jing-ji-zhi-du/` |
 | 18 | 奥利维尔·布兰查德《宏观经济学》 | 待蒸馏 | `books/p018-hong-guan-jing-ji-xue/` |
 | 19 | 保罗·海恩《经济学的思维方式》 | 待蒸馏 | `books/p019-jing-ji-xue-de-si-wei-fang/` |
