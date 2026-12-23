@@ -28,7 +28,7 @@
 | 20 | 保罗·克鲁格曼《国际经济学》 | 已蒸馏 12 张 | `books/p020-guo-ji-jing-ji-xue/` |
 | 21 | 保罗·A.萨缪尔森《经济分析基础》 | 已蒸馏 11 张 | `books/p021-jing-ji-fen-xi-ji-chu/` |
 | 22 | 本杰明·格雷厄姆《聪明的投资者》 | 已蒸馏 12 张 | `books/p022-cong-ming-de-tou-zi-zhe/` |
-| 23 | 本杰明·格雷厄姆《证券分析》 | 待蒸馏 | `books/p023-zheng-quan-fen-xi/` |
+| 23 | 本杰明·格雷厄姆《证券分析》 | 已蒸馏 13 张 | `books/p023-zheng-quan-fen-xi/` |
 | 24 | 彼得·伯恩斯坦《与天为敌：风险探索传奇》 | 待蒸馏 | `books/p024-yu-tian-wei-di-feng-xian/` |
 | 25 | 彼得·考夫曼《穷查理宝典》 | 待蒸馏 | `books/p025-qiong-cha-li-bao-dian/` |
 | 26 | 查尔斯·P.金德尔伯格《疯狂、惊恐和崩溃》 | 待蒸馏 | `books/p026-feng-kuang-jing-kong-he/` |
