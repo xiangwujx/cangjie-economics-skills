@@ -49,7 +49,7 @@
 | 41 | 弗农·史密斯《实验经济学》 | 已蒸馏 11 张 | `books/p041-shi-yan-jing-ji-xue/` |
 | 42 | 富兰克·H·奈特《风险、不确定性与利润》 | 待蒸馏 | `books/p042-feng-xian-bu-que-ding-xing/` |
 | 43 | 冈纳·缪尔达尔《货币均衡论》 | 已蒸馏 11 张 | `books/p043-huo-bi-jun-heng-lun/` |
-| 44 | 古斯塔夫·卡塞尔《社会经济学理论》 | 待蒸馏 | `books/p044-she-hui-jing-ji-xue-li-lun/` |
+| 44 | 古斯塔夫·卡塞尔《社会经济学理论》 | 已蒸馏 12 张 | `books/p044-she-hui-jing-ji-xue-li-lun/` |
 | 45 | 郭建龙《中央帝国的财政密码》 | 待蒸馏 | `books/p045-zhong-yang-di-guo-de-cai/` |
 | 46 | 哈尔·范里安《微观经济分析》 | 待蒸馏 | `books/p046-wei-guan-jing-ji-fen-xi/` |
 | 47 | 哈尔·范里安《微观经济学：现代观点》 | 待蒸馏 | `books/p047-wei-guan-jing-ji-xue-xian/` |
