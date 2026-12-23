@@ -11,7 +11,7 @@
 | 3 | 阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》 | 已蒸馏 12 张 | `books/p003-diao-yu-cao-zong-yu-qi-pian/` |
 | 4 | 阿列桑德洛·荣卡格利亚《经济思想简史》 | 已蒸馏 10 张 | `books/p004-jing-ji-si-xiang-jian-shi/` |
 | 5 | 阿马蒂亚·森《以自由看待发展》 | 已蒸馏 10 张 | `books/p005-yi-zi-you-kan-dai-fa-zhan/` |
-| 6 | 阿马蒂亚·森《正义的理念》 | 待蒸馏 | `books/p006-zheng-yi-de-li-nian/` |
+| 6 | 阿马蒂亚·森《正义的理念》 | 已蒸馏 10 张 | `books/p006-zheng-yi-de-li-nian/` |
 | 7 | 阿斯瓦斯·达摩达兰《估值》 | 待蒸馏 | `books/p007-gu-zhi/` |
 | 8 | 阿维纳什·迪克西特《策略思维》 | 待蒸馏 | `books/p008-ce-lve-si-wei/` |
 | 9 | 阿西莫格鲁、罗宾逊《国家为什么会失败》 | 待蒸馏 | `books/p009-guo-jia-wei-shen-me-hui-shi/` |
