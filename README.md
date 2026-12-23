@@ -39,7 +39,7 @@
 | 31 | 蒂姆·科勒三《估值：公司价值的衡量与管理》 | 待蒸馏 | `books/p031-gu-zhi-gong-si-jia-zhi-de/` |
 | 32 | 蒂耶利·伽鲁瓦《金钱心理学》 | 已蒸馏 11 张 | `books/p032-jin-qian-xin-li-xue/` |
 | 33 | 菲利普·费雪《怎样选择成长股》 | 待蒸馏 | `books/p033-zen-yang-xuan-ze-cheng/` |
-| 34 | 弗雷德里克·S·米什金《货币金融学》 | 待蒸馏 | `books/p034-huo-bi-jin-rong-xue/` |
+| 34 | 弗雷德里克·S·米什金《货币金融学》 | 已蒸馏 13 张 | `books/p034-huo-bi-jin-rong-xue/` |
 | 35 | 弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》 | 待蒸馏 | `books/p035-huo-bi-de-fei-guo-jia-hua/` |
 | 36 | 弗里德里希·奥古斯特·冯·哈耶克《价格与生产》 | 待蒸馏 | `books/p036-jia-ge-yu-sheng-chan/` |
 | 37 | 弗里德里希·奥古斯特·冯·哈耶克《通往奴役之路》 | 待蒸馏 | `books/p037-tong-wang-nu-yi-zhi-lu/` |
