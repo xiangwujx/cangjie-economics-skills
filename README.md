@@ -18,7 +18,7 @@
 | 10 | 阿西莫格鲁、罗宾逊《自由的窄廊》 | 待蒸馏 | `books/p010-zi-you-de-zhai-lang/` |
 | 11 | 阿西莫格鲁、约翰逊《权力与进步》 | 待蒸馏 | `books/p011-quan-li-yu-jin-bu/` |
 | 12 | 埃德蒙·费尔普斯《通货膨胀政策与失业理论》 | 待蒸馏 | `books/p012-tong-huo-peng-zhang-zheng/` |
-| 13 | 埃里克·乔根森《纳瓦尔宝典》 | 待蒸馏 | `books/p013-na-wa-er-bao-dian/` |
+| 13 | 埃里克·乔根森《纳瓦尔宝典》 | 已蒸馏 11 张 | `books/p013-na-wa-er-bao-dian/` |
 | 14 | 艾伯特·赫希曼《经济发展战略》 | 待蒸馏 | `books/p014-jing-ji-fa-zhan-zhan-lve/` |
 | 15 | 安德烈·施莱弗《并非有效的市场》 | 待蒸馏 | `books/p015-bing-fei-you-xiao-de-shi/` |
 | 16 | 奥利弗·威廉姆森《市场与层级》 | 待蒸馏 | `books/p016-shi-chang-yu-ceng-ji/` |
