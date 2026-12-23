@@ -51,7 +51,7 @@
 | 43 | 冈纳·缪尔达尔《货币均衡论》 | 已蒸馏 11 张 | `books/p043-huo-bi-jun-heng-lun/` |
 | 44 | 古斯塔夫·卡塞尔《社会经济学理论》 | 已蒸馏 12 张 | `books/p044-she-hui-jing-ji-xue-li-lun/` |
 | 45 | 郭建龙《中央帝国的财政密码》 | 待蒸馏 | `books/p045-zhong-yang-di-guo-de-cai/` |
-| 46 | 哈尔·范里安《微观经济分析》 | 待蒸馏 | `books/p046-wei-guan-jing-ji-fen-xi/` |
+| 46 | 哈尔·范里安《微观经济分析》 | 已蒸馏 12 张 | `books/p046-wei-guan-jing-ji-fen-xi/` |
 | 47 | 哈尔·范里安《微观经济学：现代观点》 | 待蒸馏 | `books/p047-wei-guan-jing-ji-xue-xian/` |
 | 48 | 哈里·M.马科维茨《资产组合选择》 | 待蒸馏 | `books/p048-zi-chan-zu-he-xuan-ze/` |
 | 49 | 海曼·明斯基《稳定不稳定的经济》 | 待蒸馏 | `books/p049-wen-ding-bu-wen-ding-de/` |
