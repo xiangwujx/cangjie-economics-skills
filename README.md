@@ -63,7 +63,7 @@
 | 55 | 拉丰、梯若尔《政府采购与规制中的激励理论》 | 已蒸馏 15 张 | `books/p055-zheng-fu-cai-gou-yu-gui-zhi/` |
 | 56 | 莱昂内尔·罗宾斯《经济科学的性质和意义》 | 已蒸馏 14 张 | `books/p056-jing-ji-ke-xue-de-xing-zhi/` |
 | 57 | 里昂·瓦尔拉斯《纯粹经济学要义》 | 已蒸馏 14 张 | `books/p057-chun-cui-jing-ji-xue-yao-yi/` |
-| 58 | 理查德·塞勒《错误的行为》 | 待蒸馏 | `books/p058-cuo-wu-de-xing-wei/` |
+| 58 | 理查德·塞勒《错误的行为》 | 已蒸馏 15 张 | `books/p058-cuo-wu-de-xing-wei/` |
 | 59 | 理查德·M.弗兰克尔等《会计经济学》 | 待蒸馏 | `books/p059-kuai-ji-jing-ji-xue/` |
 | 60 | 路德维希·冯·米塞斯《经济学的认识论问题》 | 待蒸馏 | `books/p060-jing-ji-xue-de-ren-shi-lun/` |
 | 61 | 路德维希·冯·米塞斯《人的行为》 | 待蒸馏 | `books/p061-ren-de-xing-wei/` |
