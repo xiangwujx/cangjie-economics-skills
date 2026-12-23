@@ -1,0 +1,954 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-pin-qiong-de-ben-zhi",
+  "label": "阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》",
+  "author": "阿比吉特·班纳吉、埃斯特·迪弗洛",
+  "title": "贫穷的本质",
+  "src": "阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》LY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-jing-ji-xue-yuan-li",
+  "label": "阿尔弗雷德·马歇尔《经济学原理》",
+  "author": "阿尔弗雷德·马歇尔",
+  "title": "经济学原理",
+  "src": "阿尔弗雷德·马歇尔《经济学原理》Y.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-diao-yu-cao-zong-yu-qi-pian",
+  "label": "阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》",
+  "author": "阿克洛夫、席勒",
+  "title": "钓愚：操纵与欺骗的经济学",
+  "src": "阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-jing-ji-si-xiang-jian-shi",
+  "label": "阿列桑德洛·荣卡格利亚《经济思想简史》",
+  "author": "阿列桑德洛·荣卡格利亚",
+  "title": "经济思想简史",
+  "src": "阿列桑德洛·荣卡格利亚《经济思想简史》SY.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-yi-zi-you-kan-dai-fa-zhan",
+  "label": "阿马蒂亚·森《以自由看待发展》",
+  "author": "阿马蒂亚·森",
+  "title": "以自由看待发展",
+  "src": "阿马蒂亚·森《以自由看待发展》LY.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-zheng-yi-de-li-nian",
+  "label": "阿马蒂亚·森《正义的理念》",
+  "author": "阿马蒂亚·森",
+  "title": "正义的理念",
+  "src": "阿马蒂亚·森《正义的理念》LY.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-gu-zhi",
+  "label": "阿斯瓦斯·达摩达兰《估值》",
+  "author": "阿斯瓦斯·达摩达兰",
+  "title": "估值",
+  "src": "阿斯瓦斯·达摩达兰《估值》.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-ce-lve-si-wei",
+  "label": "阿维纳什·迪克西特《策略思维》",
+  "author": "阿维纳什·迪克西特",
+  "title": "策略思维",
+  "src": "阿维纳什·迪克西特《策略思维》.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-guo-jia-wei-shen-me-hui-shi",
+  "label": "阿西莫格鲁、罗宾逊《国家为什么会失败》",
+  "author": "阿西莫格鲁、罗宾逊",
+  "title": "国家为什么会失败",
+  "src": "阿西莫格鲁、罗宾逊《国家为什么会失败》.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-zi-you-de-zhai-lang",
+  "label": "阿西莫格鲁、罗宾逊《自由的窄廊》",
+  "author": "阿西莫格鲁、罗宾逊",
+  "title": "自由的窄廊",
+  "src": "阿西莫格鲁、罗宾逊《自由的窄廊》LY.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-quan-li-yu-jin-bu",
+  "label": "阿西莫格鲁、约翰逊《权力与进步》",
+  "author": "阿西莫格鲁、约翰逊",
+  "title": "权力与进步",
+  "src": "阿西莫格鲁、约翰逊《权力与进步》LY.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-tong-huo-peng-zhang-zheng",
+  "label": "埃德蒙·费尔普斯《通货膨胀政策与失业理论》",
+  "author": "埃德蒙·费尔普斯",
+  "title": "通货膨胀政策与失业理论",
+  "src": "埃德蒙·费尔普斯《通货膨胀政策与失业理论》LY.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-na-wa-er-bao-dian",
+  "label": "埃里克·乔根森《纳瓦尔宝典》",
+  "author": "埃里克·乔根森",
+  "title": "纳瓦尔宝典",
+  "src": "埃里克·乔根森《纳瓦尔宝典》.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-jing-ji-fa-zhan-zhan-lve",
+  "label": "艾伯特·赫希曼《经济发展战略》",
+  "author": "艾伯特·赫希曼",
+  "title": "经济发展战略",
+  "src": "艾伯特·赫希曼《经济发展战略》LY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-bing-fei-you-xiao-de-shi",
+  "label": "安德烈·施莱弗《并非有效的市场》",
+  "author": "安德烈·施莱弗",
+  "title": "并非有效的市场",
+  "src": "安德烈·施莱弗《并非有效的市场》.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-shi-chang-yu-ceng-ji",
+  "label": "奥利弗·威廉姆森《市场与层级》",
+  "author": "奥利弗·威廉姆森",
+  "title": "市场与层级",
+  "src": "奥利弗·威廉姆森《市场与层级》LY.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-zi-ben-zhu-yi-jing-ji-zhi-du",
+  "label": "奥利弗·威廉姆森《资本主义经济制度》",
+  "author": "奥利弗·威廉姆森",
+  "title": "资本主义经济制度",
+  "src": "奥利弗·威廉姆森《资本主义经济制度》.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-hong-guan-jing-ji-xue",
+  "label": "奥利维尔·布兰查德《宏观经济学》",
+  "author": "奥利维尔·布兰查德",
+  "title": "宏观经济学",
+  "src": "奥利维尔·布兰查德《宏观经济学》LY.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-jing-ji-xue-de-si-wei-fang",
+  "label": "保罗·海恩《经济学的思维方式》",
+  "author": "保罗·海恩",
+  "title": "经济学的思维方式",
+  "src": "保罗·海恩《经济学的思维方式》.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-guo-ji-jing-ji-xue",
+  "label": "保罗·克鲁格曼《国际经济学》",
+  "author": "保罗·克鲁格曼",
+  "title": "国际经济学",
+  "src": "保罗·克鲁格曼《国际经济学》.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-jing-ji-fen-xi-ji-chu",
+  "label": "保罗·A.萨缪尔森《经济分析基础》",
+  "author": "保罗·A.萨缪尔森",
+  "title": "经济分析基础",
+  "src": "保罗·A.萨缪尔森《经济分析基础》.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-cong-ming-de-tou-zi-zhe",
+  "label": "本杰明·格雷厄姆《聪明的投资者》",
+  "author": "本杰明·格雷厄姆",
+  "title": "聪明的投资者",
+  "src": "本杰明·格雷厄姆《聪明的投资者》Y.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-zheng-quan-fen-xi",
+  "label": "本杰明·格雷厄姆《证券分析》",
+  "author": "本杰明·格雷厄姆",
+  "title": "证券分析",
+  "src": "本杰明·格雷厄姆《证券分析》FY.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-yu-tian-wei-di-feng-xian",
+  "label": "彼得·伯恩斯坦《与天为敌：风险探索传奇》",
+  "author": "彼得·伯恩斯坦",
+  "title": "与天为敌：风险探索传奇",
+  "src": "彼得·伯恩斯坦《与天为敌：风险探索传奇》.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-qiong-cha-li-bao-dian",
+  "label": "彼得·考夫曼《穷查理宝典》",
+  "author": "彼得·考夫曼",
+  "title": "穷查理宝典",
+  "src": "彼得·考夫曼《穷查理宝典》LY.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-feng-kuang-jing-kong-he",
+  "label": "查尔斯·P.金德尔伯格《疯狂、惊恐和崩溃》",
+  "author": "查尔斯·P.金德尔伯格",
+  "title": "疯狂、惊恐和崩溃",
+  "src": "查尔斯·P.金德尔伯格《疯狂、惊恐和崩溃》.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-zheng-zhi-jing-ji-xue-ji-fu",
+  "label": "大卫·李嘉图《政治经济学及赋税原理》",
+  "author": "大卫·李嘉图",
+  "title": "政治经济学及赋税原理",
+  "src": "大卫·李嘉图《政治经济学及赋税原理》Y.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-bu-que-ding-zhuang-kuang",
+  "label": "丹尼尔·卡尼曼等《不确定状况下的判断》",
+  "author": "丹尼尔·卡尼曼等",
+  "title": "不确定状况下的判断",
+  "src": "丹尼尔·卡尼曼等《不确定状况下的判断》SY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-jing-ji-shi-shang-de-jie",
+  "label": "道格拉斯·诺思《经济史上的结构和变革》",
+  "author": "道格拉斯·诺思",
+  "title": "经济史上的结构和变革",
+  "src": "道格拉斯·诺思《经济史上的结构和变革》LY.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-zhi-du-zhi-du-bian-qian-yu",
+  "label": "道格拉斯·诺思《制度、制度变迁与经济绩效》",
+  "author": "道格拉斯·诺思",
+  "title": "制度、制度变迁与经济绩效",
+  "src": "道格拉斯·诺思《制度、制度变迁与经济绩效》.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-gu-zhi-gong-si-jia-zhi-de",
+  "label": "蒂姆·科勒三《估值：公司价值的衡量与管理》",
+  "author": "蒂姆·科勒三",
+  "title": "估值：公司价值的衡量与管理",
+  "src": "蒂姆·科勒三《估值：公司价值的衡量与管理》.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-jin-qian-xin-li-xue",
+  "label": "蒂耶利·伽鲁瓦《金钱心理学》",
+  "author": "蒂耶利·伽鲁瓦",
+  "title": "金钱心理学",
+  "src": "蒂耶利·伽鲁瓦《金钱心理学》LY.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-zen-yang-xuan-ze-cheng",
+  "label": "菲利普·费雪《怎样选择成长股》",
+  "author": "菲利普·费雪",
+  "title": "怎样选择成长股",
+  "src": "菲利普·费雪《怎样选择成长股》.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-huo-bi-jin-rong-xue",
+  "label": "弗雷德里克·S·米什金《货币金融学》",
+  "author": "弗雷德里克·S·米什金",
+  "title": "货币金融学",
+  "src": "弗雷德里克·S·米什金《货币金融学》y.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-huo-bi-de-fei-guo-jia-hua",
+  "label": "弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》",
+  "author": "弗里德里希·奥古斯特·冯·哈耶克",
+  "title": "货币的非国家化",
+  "src": "弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》Y.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-jia-ge-yu-sheng-chan",
+  "label": "弗里德里希·奥古斯特·冯·哈耶克《价格与生产》",
+  "author": "弗里德里希·奥古斯特·冯·哈耶克",
+  "title": "价格与生产",
+  "src": "弗里德里希·奥古斯特·冯·哈耶克《价格与生产》LY.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-tong-wang-nu-yi-zhi-lu",
+  "label": "弗里德里希·奥古斯特·冯·哈耶克《通往奴役之路》",
+  "author": "弗里德里希·奥古斯特·冯·哈耶克",
+  "title": "通往奴役之路",
+  "src": "弗里德里希·奥古斯特·冯·哈耶克《通往奴役之路》SY.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-zi-you-zhi-xu-yuan-li",
+  "label": "弗里德里希·奥古斯特·冯·哈耶克《自由秩序原理》",
+  "author": "弗里德里希·奥古斯特·冯·哈耶克",
+  "title": "自由秩序原理",
+  "src": "弗里德里希·奥古斯特·冯·哈耶克《自由秩序原理》.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-zheng-zhi-jing-ji-xue-de",
+  "label": "弗里德里希·李斯特《政治经济学的国民体系》",
+  "author": "弗里德里希·李斯特",
+  "title": "政治经济学的国民体系",
+  "src": "弗里德里希·李斯特《政治经济学的国民体系》Y.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-xin-zhi-du-jing-ji-xue",
+  "label": "弗鲁博顿+芮切特《新制度经济学》",
+  "author": "弗鲁博顿+芮切特",
+  "title": "新制度经济学",
+  "src": "弗鲁博顿+芮切特《新制度经济学》.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-shi-yan-jing-ji-xue",
+  "label": "弗农·史密斯《实验经济学》",
+  "author": "弗农·史密斯",
+  "title": "实验经济学",
+  "src": "弗农·史密斯《实验经济学》.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-feng-xian-bu-que-ding-xing",
+  "label": "富兰克·H·奈特《风险、不确定性与利润》",
+  "author": "富兰克·H·奈特",
+  "title": "风险、不确定性与利润",
+  "src": "富兰克·H·奈特《风险、不确定性与利润》.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-huo-bi-jun-heng-lun",
+  "label": "冈纳·缪尔达尔《货币均衡论》",
+  "author": "冈纳·缪尔达尔",
+  "title": "货币均衡论",
+  "src": "冈纳·缪尔达尔《货币均衡论》LY.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-she-hui-jing-ji-xue-li-lun",
+  "label": "古斯塔夫·卡塞尔《社会经济学理论》",
+  "author": "古斯塔夫·卡塞尔",
+  "title": "社会经济学理论",
+  "src": "古斯塔夫·卡塞尔《社会经济学理论》LY.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-zhong-yang-di-guo-de-cai",
+  "label": "郭建龙《中央帝国的财政密码》",
+  "author": "郭建龙",
+  "title": "中央帝国的财政密码",
+  "src": "郭建龙《中央帝国的财政密码》.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-wei-guan-jing-ji-fen-xi",
+  "label": "哈尔·范里安《微观经济分析》",
+  "author": "哈尔·范里安",
+  "title": "微观经济分析",
+  "src": "哈尔·范里安《微观经济分析》LY.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-wei-guan-jing-ji-xue-xian",
+  "label": "哈尔·范里安《微观经济学：现代观点》",
+  "author": "哈尔·范里安",
+  "title": "微观经济学：现代观点",
+  "src": "哈尔·范里安《微观经济学：现代观点》.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-zi-chan-zu-he-xuan-ze",
+  "label": "哈里·M.马科维茨《资产组合选择》",
+  "author": "哈里·M.马科维茨",
+  "title": "资产组合选择",
+  "src": "哈里·M.马科维茨《资产组合选择》.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-wen-ding-bu-wen-ding-de",
+  "label": "海曼·明斯基《稳定不稳定的经济》",
+  "author": "海曼·明斯基",
+  "title": "稳定不稳定的经济",
+  "src": "海曼·明斯基《稳定不稳定的经济》LY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-zi-ben-lun",
+  "label": "卡尔·马克思《资本论》",
+  "author": "卡尔·马克思",
+  "title": "资本论",
+  "src": "卡尔·马克思《资本论》Y.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-guo-min-jing-ji-xue-yuan-li",
+  "label": "卡尔·门格尔《国民经济学原理》",
+  "author": "卡尔·门格尔",
+  "title": "国民经济学原理",
+  "src": "卡尔·门格尔《国民经济学原理》Y.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-xing-wei-bo-yi-lun",
+  "label": "科林·卡默勒《行为博弈论》",
+  "author": "科林·卡默勒",
+  "title": "行为博弈论",
+  "src": "科林·卡默勒《行为博弈论》LY.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-li-xi-yu-jia-ge",
+  "label": "克努特·维克塞尔《利息与价格》",
+  "author": "克努特·维克塞尔",
+  "title": "利息与价格",
+  "src": "克努特·维克塞尔《利息与价格》Y.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-she-hui-xuan-ze-yu-ge-ren",
+  "label": "肯尼斯·J.阿罗《社会选择与个人价值》",
+  "author": "肯尼斯·J.阿罗",
+  "title": "社会选择与个人价值",
+  "src": "肯尼斯·J.阿罗《社会选择与个人价值》Y.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-zheng-fu-cai-gou-yu-gui-zhi",
+  "label": "拉丰、梯若尔《政府采购与规制中的激励理论》",
+  "author": "拉丰、梯若尔",
+  "title": "政府采购与规制中的激励理论",
+  "src": "拉丰、梯若尔《政府采购与规制中的激励理论》.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-jing-ji-ke-xue-de-xing-zhi",
+  "label": "莱昂内尔·罗宾斯《经济科学的性质和意义》",
+  "author": "莱昂内尔·罗宾斯",
+  "title": "经济科学的性质和意义",
+  "src": "莱昂内尔·罗宾斯《经济科学的性质和意义》FY.md"
+ },
+ {
+  "idx": "p057",
+  "dir": "p057-chun-cui-jing-ji-xue-yao-yi",
+  "label": "里昂·瓦尔拉斯《纯粹经济学要义》",
+  "author": "里昂·瓦尔拉斯",
+  "title": "纯粹经济学要义",
+  "src": "里昂·瓦尔拉斯《纯粹经济学要义》Y.md"
+ },
+ {
+  "idx": "p058",
+  "dir": "p058-cuo-wu-de-xing-wei",
+  "label": "理查德·塞勒《错误的行为》",
+  "author": "理查德·塞勒",
+  "title": "错误的行为",
+  "src": "理查德·塞勒《错误的行为》.md"
+ },
+ {
+  "idx": "p059",
+  "dir": "p059-kuai-ji-jing-ji-xue",
+  "label": "理查德·M.弗兰克尔等《会计经济学》",
+  "author": "理查德·M.弗兰克尔等",
+  "title": "会计经济学",
+  "src": "理查德·M.弗兰克尔等《会计经济学》LY.md"
+ },
+ {
+  "idx": "p060",
+  "dir": "p060-jing-ji-xue-de-ren-shi-lun",
+  "label": "路德维希·冯·米塞斯《经济学的认识论问题》",
+  "author": "路德维希·冯·米塞斯",
+  "title": "经济学的认识论问题",
+  "src": "路德维希·冯·米塞斯《经济学的认识论问题》FY.md"
+ },
+ {
+  "idx": "p061",
+  "dir": "p061-ren-de-xing-wei",
+  "label": "路德维希·冯·米塞斯《人的行为》",
+  "author": "路德维希·冯·米塞斯",
+  "title": "人的行为",
+  "src": "路德维希·冯·米塞斯《人的行为》@.md"
+ },
+ {
+  "idx": "p062",
+  "dir": "p062-lian-xu-shi-jian-jin-rong",
+  "label": "罗伯特·默顿《连续时间金融》",
+  "author": "罗伯特·默顿",
+  "title": "连续时间金融",
+  "src": "罗伯特·默顿《连续时间金融》LY.md"
+ },
+ {
+  "idx": "p063",
+  "dir": "p063-zeng-zhang-li-lun-yi-zhong",
+  "label": "罗伯特·索洛《增长理论：一种说明》",
+  "author": "罗伯特·索洛",
+  "title": "增长理论：一种说明",
+  "src": "罗伯特·索洛《增长理论：一种说明》.md"
+ },
+ {
+  "idx": "p064",
+  "dir": "p064-shi-su-zhe-xue-jia",
+  "label": "罗伯特·L·海尔布隆纳《世俗哲学家》",
+  "author": "罗伯特·L·海尔布隆纳",
+  "title": "世俗哲学家",
+  "src": "罗伯特·L·海尔布隆纳《世俗哲学家》J.md"
+ },
+ {
+  "idx": "p065",
+  "dir": "p065-bo-yi-lun-mao-dun-yu-chong",
+  "label": "罗杰·迈尔森《博弈论：矛盾与冲突分析》",
+  "author": "罗杰·迈尔森",
+  "title": "博弈论：矛盾与冲突分析",
+  "src": "罗杰·迈尔森《博弈论：矛盾与冲突分析》.md"
+ },
+ {
+  "idx": "p066",
+  "dir": "p066-qi-ye-shi-chang-yu-fa-lv",
+  "label": "罗纳德·哈里·科斯《企业、市场与法律》",
+  "author": "罗纳德·哈里·科斯",
+  "title": "企业、市场与法律",
+  "src": "罗纳德·哈里·科斯《企业、市场与法律》.md"
+ },
+ {
+  "idx": "p067",
+  "dir": "p067-qi-ye-de-xing-zhi",
+  "label": "罗纳德·哈里·科斯《企业的性质》",
+  "author": "罗纳德·哈里·科斯",
+  "title": "企业的性质",
+  "src": "罗纳德·哈里·科斯《企业的性质》Y.md"
+ },
+ {
+  "idx": "p068",
+  "dir": "p068-li-xi-yu-jia-ge-huo-bi",
+  "label": "迈克尔·伍德福德《利息与价格：货币政策理论基础》",
+  "author": "迈克尔·伍德福德",
+  "title": "利息与价格：货币政策理论基础",
+  "src": "迈克尔·伍德福德《利息与价格：货币政策理论基础》.md"
+ },
+ {
+  "idx": "p069",
+  "dir": "p069-qi-quan-ding-jia-li-lun",
+  "label": "迈伦·斯科尔斯《期权定价理论》",
+  "author": "迈伦·斯科尔斯",
+  "title": "期权定价理论",
+  "src": "迈伦·斯科尔斯《期权定价理论》LY.md"
+ },
+ {
+  "idx": "p070",
+  "dir": "p070-mei-guo-huo-bi-shi",
+  "label": "米尔顿·弗里德曼、安娜·J.施瓦茨《美国货币史》",
+  "author": "米尔顿·弗里德曼、安娜·J.施瓦茨",
+  "title": "美国货币史",
+  "src": "米尔顿·弗里德曼、安娜·J.施瓦茨《美国货币史》.md"
+ },
+ {
+  "idx": "p071",
+  "dir": "p071-zi-ben-zhu-yi-yu-zi-you",
+  "label": "米尔顿·弗里德曼《资本主义与自由》",
+  "author": "米尔顿·弗里德曼",
+  "title": "资本主义与自由",
+  "src": "米尔顿·弗里德曼《资本主义与自由》SY.md"
+ },
+ {
+  "idx": "p072",
+  "dir": "p072-jin-qian-xin-li-xue",
+  "label": "摩根·豪泽尔《金钱心理学》",
+  "author": "摩根·豪泽尔",
+  "title": "金钱心理学",
+  "src": "摩根·豪泽尔《金钱心理学》LY.md"
+ },
+ {
+  "idx": "p073",
+  "dir": "p073-zi-ben-cheng-ben-gong-si",
+  "label": "莫迪利阿尼、米勒《资本成本、公司财务与投资理论》",
+  "author": "莫迪利阿尼、米勒",
+  "title": "资本成本、公司财务与投资理论",
+  "src": "莫迪利阿尼、米勒《资本成本、公司财务与投资理论》.md"
+ },
+ {
+  "idx": "p074",
+  "dir": "p074-mu-lu-suo-yin",
+  "label": "《目录索引》",
+  "author": "",
+  "title": "目录索引",
+  "src": "目录索引.md"
+ },
+ {
+  "idx": "p075",
+  "dir": "p075-ren-jing-ji-yu-guo-jia",
+  "label": "穆雷·罗斯巴德《人、经济与国家》",
+  "author": "穆雷·罗斯巴德",
+  "title": "人、经济与国家",
+  "src": "穆雷·罗斯巴德《人、经济与国家》LY.md"
+ },
+ {
+  "idx": "p076",
+  "dir": "p076-jing-ji-bian-qian-de-yan",
+  "label": "纳尔逊、温特《经济变迁的演化理论》",
+  "author": "纳尔逊、温特",
+  "title": "经济变迁的演化理论",
+  "src": "纳尔逊、温特《经济变迁的演化理论》LY.md"
+ },
+ {
+  "idx": "p077",
+  "dir": "p077-fan-cui-ruo-cong-bu-que",
+  "label": "纳西姆·尼古拉斯·塔勒布《反脆弱：从不确定性中获益》",
+  "author": "纳西姆·尼古拉斯·塔勒布",
+  "title": "反脆弱：从不确定性中获益",
+  "src": "纳西姆·尼古拉斯·塔勒布《反脆弱：从不确定性中获益》LY.md"
+ },
+ {
+  "idx": "p078",
+  "dir": "p078-xi-fang-shi-jie-de-xing-qi",
+  "label": "诺斯、托马斯《西方世界的兴起》",
+  "author": "诺斯、托马斯",
+  "title": "西方世界的兴起",
+  "src": "诺斯、托马斯《西方世界的兴起》.md"
+ },
+ {
+  "idx": "p079",
+  "dir": "p079-zi-ben-shi-zheng-lun",
+  "label": "欧根·冯·庞巴维克《资本实证论》",
+  "author": "欧根·冯·庞巴维克",
+  "title": "资本实证论",
+  "src": "欧根·冯·庞巴维克《资本实证论》Y.md"
+ },
+ {
+  "idx": "p080",
+  "dir": "p080-li-xi-li-lun",
+  "label": "欧文·费雪《利息理论》",
+  "author": "欧文·费雪",
+  "title": "利息理论",
+  "src": "欧文·费雪《利息理论》LY.md"
+ },
+ {
+  "idx": "p081",
+  "dir": "p081-ba-fei-te-de-hu-cheng-he",
+  "label": "帕特·多尔西《巴菲特的护城河》",
+  "author": "帕特·多尔西",
+  "title": "巴菲特的护城河",
+  "src": "帕特·多尔西《巴菲特的护城河》.md"
+ },
+ {
+  "idx": "p082",
+  "dir": "p082-ning-meng-shi-chang-zhi",
+  "label": "乔治·阿克洛夫《柠檬市场：质量不确定性与市场机制》",
+  "author": "乔治·阿克洛夫",
+  "title": "柠檬市场：质量不确定性与市场机制",
+  "src": "乔治·阿克洛夫《柠檬市场：质量不确定性与市场机制》Y.md"
+ },
+ {
+  "idx": "p083",
+  "dir": "p083-lun-ma-ke-si-zhu-yi-jing-ji",
+  "label": "琼·罗宾逊《论马克思主义经济学》",
+  "author": "琼·罗宾逊",
+  "title": "论马克思主义经济学",
+  "src": "琼·罗宾逊《论马克思主义经济学》Y.md"
+ },
+ {
+  "idx": "p084",
+  "dir": "p084-zi-ben-ji-lei-lun",
+  "label": "琼·罗宾逊《资本积累论》",
+  "author": "琼·罗宾逊",
+  "title": "资本积累论",
+  "src": "琼·罗宾逊《资本积累论》Y.md"
+ },
+ {
+  "idx": "p085",
+  "dir": "p085-chan-ye-zu-zhi-li-lun",
+  "label": "让·梯若尔《产业组织理论》",
+  "author": "让·梯若尔",
+  "title": "产业组织理论",
+  "src": "让·梯若尔《产业组织理论》.md"
+ },
+ {
+  "idx": "p086",
+  "dir": "p086-jia-zhi-li-lun",
+  "label": "热拉尔·德布鲁《价值理论》",
+  "author": "热拉尔·德布鲁",
+  "title": "价值理论",
+  "src": "热拉尔·德布鲁《价值理论》Y.md"
+ },
+ {
+  "idx": "p087",
+  "dir": "p087-jing-ji-xing-wei-yu-zhi-du",
+  "label": "思拉恩·埃格特森《经济行为与制度》",
+  "author": "思拉恩·埃格特森",
+  "title": "经济行为与制度",
+  "src": "思拉恩·埃格特森《经济行为与制度》.md"
+ },
+ {
+  "idx": "p088",
+  "dir": "p088-tao-li-ding-jia-li-lun",
+  "label": "斯蒂芬·罗斯《套利定价理论》",
+  "author": "斯蒂芬·罗斯",
+  "title": "套利定价理论",
+  "src": "斯蒂芬·罗斯《套利定价理论》LY.md"
+ },
+ {
+  "idx": "p089",
+  "dir": "p089-ren-kou-lun",
+  "label": "托马斯·罗伯特·马尔萨斯《人口论》",
+  "author": "托马斯·罗伯特·马尔萨斯",
+  "title": "人口论",
+  "src": "托马斯·罗伯特·马尔萨斯《人口论》Y.md"
+ },
+ {
+  "idx": "p090",
+  "dir": "p090-jing-ji-xue-de-si-wei-fang",
+  "label": "托马斯·索维尔《经济学的思维方式》",
+  "author": "托马斯·索维尔",
+  "title": "经济学的思维方式",
+  "src": "托马斯·索维尔《经济学的思维方式》.md"
+ },
+ {
+  "idx": "p091",
+  "dir": "p091-chong-tu-de-zhan-lve",
+  "label": "托马斯·C.谢林《冲突的战略》",
+  "author": "托马斯·C.谢林",
+  "title": "冲突的战略",
+  "src": "托马斯·C.谢林《冲突的战略》.md"
+ },
+ {
+  "idx": "p092",
+  "dir": "p092-zheng-zhi-jing-ji-xue-li-lun",
+  "label": "威廉·斯坦利·杰文斯《政治经济学理论》",
+  "author": "威廉·斯坦利·杰文斯",
+  "title": "政治经济学理论",
+  "src": "威廉·斯坦利·杰文斯《政治经济学理论》Y.md"
+ },
+ {
+  "idx": "p093",
+  "dir": "p093-xin-xi-jing-ji-xue",
+  "label": "乌家培—谢康—肖静华《信息经济学》",
+  "author": "乌家培—谢康—肖静华",
+  "title": "信息经济学",
+  "src": "乌家培—谢康—肖静华《信息经济学》.md"
+ },
+ {
+  "idx": "p094",
+  "dir": "p094-jiao-yu-de-jing-ji-jia-zhi",
+  "label": "西奥多·W.舒尔茨《教育的经济价值》",
+  "author": "西奥多·W.舒尔茨",
+  "title": "教育的经济价值",
+  "src": "西奥多·W.舒尔茨《教育的经济价值》@.md"
+ },
+ {
+  "idx": "p095",
+  "dir": "p095-jing-ji-zhou-qi-li-lun-yan",
+  "label": "小罗伯特·卢卡斯《经济周期理论研究》",
+  "author": "小罗伯特·卢卡斯",
+  "title": "经济周期理论研究",
+  "src": "小罗伯特·卢卡斯《经济周期理论研究》Y.md"
+ },
+ {
+  "idx": "p096",
+  "dir": "p096-guo-fu-lun",
+  "label": "亚当·斯密《国富论》",
+  "author": "亚当·斯密",
+  "title": "国富论",
+  "src": "亚当·斯密《国富论》SY.md"
+ },
+ {
+  "idx": "p097",
+  "dir": "p097-guo-min-cai-fu-de-xing-zhi",
+  "label": "亚当·斯密《国民财富的性质和原因的研究》",
+  "author": "亚当·斯密",
+  "title": "国民财富的性质和原因的研究",
+  "src": "亚当·斯密《国民财富的性质和原因的研究》Y.md"
+ },
+ {
+  "idx": "p098",
+  "dir": "p098-jing-ji-luo-hou-de-li-shi",
+  "label": "亚历山大·格申克龙《经济落后的历史透视》",
+  "author": "亚历山大·格申克龙",
+  "title": "经济落后的历史透视",
+  "src": "亚历山大·格申克龙《经济落后的历史透视》LY.md"
+ },
+ {
+  "idx": "p099",
+  "dir": "p099-jing-zheng-yu-qi-ye-jia",
+  "label": "伊斯雷尔·柯兹纳《竞争与企业家精神》",
+  "author": "伊斯雷尔·柯兹纳",
+  "title": "竞争与企业家精神",
+  "src": "伊斯雷尔·柯兹纳《竞争与企业家精神》LY.md"
+ },
+ {
+  "idx": "p100",
+  "dir": "p100-you-xiao-shi-chang-jia-she",
+  "label": "尤金·法玛《有效市场假设》",
+  "author": "尤金·法玛",
+  "title": "有效市场假设",
+  "src": "尤金·法玛《有效市场假设》LY.md"
+ },
+ {
+  "idx": "p101",
+  "dir": "p101-bo-yi-lun-yu-jing-ji-xing",
+  "label": "约翰·冯·诺伊曼等《博弈论与经济行为》",
+  "author": "约翰·冯·诺伊曼等",
+  "title": "博弈论与经济行为",
+  "src": "约翰·冯·诺伊曼等《博弈论与经济行为》@.md"
+ },
+ {
+  "idx": "p102",
+  "dir": "p102-jia-zhi-yu-zi-ben",
+  "label": "约翰·理查德·希克斯《价值与资本》",
+  "author": "约翰·理查德·希克斯",
+  "title": "价值与资本",
+  "src": "约翰·理查德·希克斯《价值与资本》Y.md"
+ },
+ {
+  "idx": "p103",
+  "dir": "p103-kai-en-si-jing-ji-xue-pi-pan",
+  "label": "约翰·理查德·希克斯《凯恩斯经济学批判》",
+  "author": "约翰·理查德·希克斯",
+  "title": "凯恩斯经济学批判",
+  "src": "约翰·理查德·希克斯《凯恩斯经济学批判》.md"
+ },
+ {
+  "idx": "p104",
+  "dir": "p104-jiu-ye-li-xi-he-huo-bi-tong",
+  "label": "约翰·梅纳德·凯恩斯《就业、利息和货币通论》",
+  "author": "约翰·梅纳德·凯恩斯",
+  "title": "就业、利息和货币通论",
+  "src": "约翰·梅纳德·凯恩斯《就业、利息和货币通论》Y.md"
+ },
+ {
+  "idx": "p105",
+  "dir": "p105-fei-he-zuo-bo-yi",
+  "label": "约翰·纳什《非合作博弈》",
+  "author": "约翰·纳什",
+  "title": "非合作博弈",
+  "src": "约翰·纳什《非合作博弈》LY.md"
+ },
+ {
+  "idx": "p106",
+  "dir": "p106-zheng-zhi-jing-ji-xue-yuan",
+  "label": "约翰·斯图亚特·穆勒《政治经济学原理》",
+  "author": "约翰·斯图亚特·穆勒",
+  "title": "政治经济学原理",
+  "src": "约翰·斯图亚特·穆勒《政治经济学原理》LY.md"
+ },
+ {
+  "idx": "p107",
+  "dir": "p107-jing-ji-shi-li-lun",
+  "label": "约翰·R.希克斯《经济史理论》",
+  "author": "约翰·R.希克斯",
+  "title": "经济史理论",
+  "src": "约翰·R.希克斯《经济史理论》Y.md"
+ },
+ {
+  "idx": "p108",
+  "dir": "p108-jing-ji-fa-zhan-li-lun",
+  "label": "约瑟夫·阿洛伊斯·熊彼特《经济发展理论》",
+  "author": "约瑟夫·阿洛伊斯·熊彼特",
+  "title": "经济发展理论",
+  "src": "约瑟夫·阿洛伊斯·熊彼特《经济发展理论》Y.md"
+ },
+ {
+  "idx": "p109",
+  "dir": "p109-jing-ji-fen-xi-shi",
+  "label": "约瑟夫·阿洛伊斯·熊彼特《经济分析史》",
+  "author": "约瑟夫·阿洛伊斯·熊彼特",
+  "title": "经济分析史",
+  "src": "约瑟夫·阿洛伊斯·熊彼特《经济分析史》.md"
+ },
+ {
+  "idx": "p110",
+  "dir": "p110-shang-ye-zhou-qi",
+  "label": "约瑟夫·阿洛伊斯·熊彼特《商业周期》",
+  "author": "约瑟夫·阿洛伊斯·熊彼特",
+  "title": "商业周期",
+  "src": "约瑟夫·阿洛伊斯·熊彼特《商业周期》LY.md"
+ },
+ {
+  "idx": "p111",
+  "dir": "p111-zi-ben-zhu-yi-she-hui-zhu",
+  "label": "约瑟夫·阿洛伊斯·熊彼特《资本主义、社会主义与民主》",
+  "author": "约瑟夫·阿洛伊斯·熊彼特",
+  "title": "资本主义、社会主义与民主",
+  "src": "约瑟夫·阿洛伊斯·熊彼特《资本主义、社会主义与民主》.md"
+ },
+ {
+  "idx": "p112",
+  "dir": "p112-xin-xi-jing-ji-xue-ji-ben",
+  "label": "约瑟夫·斯蒂格利茨《信息经济学：基本原理》",
+  "author": "约瑟夫·斯蒂格利茨",
+  "title": "信息经济学：基本原理",
+  "src": "约瑟夫·斯蒂格利茨《信息经济学：基本原理》.md"
+ },
+ {
+  "idx": "p113",
+  "dir": "p113-qun-ti-de-zhi-hui",
+  "label": "詹姆斯·索罗维基《群体的智慧》",
+  "author": "詹姆斯·索罗维基",
+  "title": "群体的智慧",
+  "src": "詹姆斯·索罗维基《群体的智慧》.md"
+ },
+ {
+  "idx": "p114",
+  "dir": "p114-bo-yi-lun-yu-xin-xi-jing-ji",
+  "label": "张维迎《博弈论与信息经济学》",
+  "author": "张维迎",
+  "title": "博弈论与信息经济学",
+  "src": "张维迎《博弈论与信息经济学》.md"
+ },
+ {
+  "idx": "p115",
+  "dir": "p115-jing-ji-jie-shi",
+  "label": "张五常《经济解释》",
+  "author": "张五常",
+  "title": "经济解释",
+  "src": "张五常《经济解释》.md"
+ },
+ {
+  "idx": "p116",
+  "dir": "p116-jing-ji-xue-jian-shi",
+  "label": "E.雷·坎特伯里《经济学简史》",
+  "author": "E.雷·坎特伯里",
+  "title": "经济学简史",
+  "src": "E.雷·坎特伯里《经济学简史》J.md"
+ },
+ {
+  "idx": "p117",
+  "dir": "p117-hong-guan-jing-ji-xue",
+  "label": "N·格里高利·曼昆《宏观经济学》",
+  "author": "N·格里高利·曼昆",
+  "title": "宏观经济学",
+  "src": "N·格里高利·曼昆《宏观经济学》LY.md"
+ },
+ {
+  "idx": "p118",
+  "dir": "p118-jing-ji-xue-yuan-li",
+  "label": "N·格里高利·曼昆《经济学原理》",
+  "author": "N·格里高利·曼昆",
+  "title": "经济学原理",
+  "src": "N·格里高利·曼昆《经济学原理》（第九版）.md"
+ },
+ {
+  "idx": "p119",
+  "dir": "p119-lao-dong-wu-xian-gong-ji",
+  "label": "W.阿瑟·刘易斯《劳动无限供给条件下的经济发展》",
+  "author": "W.阿瑟·刘易斯",
+  "title": "劳动无限供给条件下的经济发展",
+  "src": "W.阿瑟·刘易斯《劳动无限供给条件下的经济发展》.md"
+ }
+]
