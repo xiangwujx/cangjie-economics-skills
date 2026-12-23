@@ -37,7 +37,7 @@
 | 29 | 道格拉斯·诺思《经济史上的结构和变革》 | 待蒸馏 | `books/p029-jing-ji-shi-shang-de-jie/` |
 | 30 | 道格拉斯·诺思《制度、制度变迁与经济绩效》 | 待蒸馏 | `books/p030-zhi-du-zhi-du-bian-qian-yu/` |
 | 31 | 蒂姆·科勒三《估值：公司价值的衡量与管理》 | 待蒸馏 | `books/p031-gu-zhi-gong-si-jia-zhi-de/` |
-| 32 | 蒂耶利·伽鲁瓦《金钱心理学》 | 待蒸馏 | `books/p032-jin-qian-xin-li-xue/` |
+| 32 | 蒂耶利·伽鲁瓦《金钱心理学》 | 已蒸馏 11 张 | `books/p032-jin-qian-xin-li-xue/` |
 | 33 | 菲利普·费雪《怎样选择成长股》 | 待蒸馏 | `books/p033-zen-yang-xuan-ze-cheng/` |
 | 34 | 弗雷德里克·S·米什金《货币金融学》 | 待蒸馏 | `books/p034-huo-bi-jin-rong-xue/` |
 | 35 | 弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》 | 待蒸馏 | `books/p035-huo-bi-de-fei-guo-jia-hua/` |
