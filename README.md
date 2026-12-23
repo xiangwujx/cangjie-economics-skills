@@ -68,7 +68,7 @@
 | 60 | 路德维希·冯·米塞斯《经济学的认识论问题》 | 已蒸馏 17 张 | `books/p060-jing-ji-xue-de-ren-shi-lun/` |
 | 61 | 路德维希·冯·米塞斯《人的行为》 | 已蒸馏 14 张 | `books/p061-ren-de-xing-wei/` |
 | 62 | 罗伯特·默顿《连续时间金融》 | 已蒸馏 14 张 | `books/p062-lian-xu-shi-jian-jin-rong/` |
-| 63 | 罗伯特·索洛《增长理论：一种说明》 | 待蒸馏 | `books/p063-zeng-zhang-li-lun-yi-zhong/` |
+| 63 | 罗伯特·索洛《增长理论：一种说明》 | 已蒸馏 13 张 | `books/p063-zeng-zhang-li-lun-yi-zhong/` |
 | 64 | 罗伯特·L·海尔布隆纳《世俗哲学家》 | 待蒸馏 | `books/p064-shi-su-zhe-xue-jia/` |
 | 65 | 罗杰·迈尔森《博弈论：矛盾与冲突分析》 | 待蒸馏 | `books/p065-bo-yi-lun-mao-dun-yu-chong/` |
 | 66 | 罗纳德·哈里·科斯《企业、市场与法律》 | 待蒸馏 | `books/p066-qi-ye-shi-chang-yu-fa-lv/` |
