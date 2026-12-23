@@ -9,7 +9,7 @@
 | 1 | 阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》 | 已蒸馏 10 张 | `books/p001-pin-qiong-de-ben-zhi/` |
 | 2 | 阿尔弗雷德·马歇尔《经济学原理》 | 已蒸馏 12 张 | `books/p002-jing-ji-xue-yuan-li/` |
 | 3 | 阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》 | 已蒸馏 12 张 | `books/p003-diao-yu-cao-zong-yu-qi-pian/` |
-| 4 | 阿列桑德洛·荣卡格利亚《经济思想简史》 | 待蒸馏 | `books/p004-jing-ji-si-xiang-jian-shi/` |
+| 4 | 阿列桑德洛·荣卡格利亚《经济思想简史》 | 已蒸馏 10 张 | `books/p004-jing-ji-si-xiang-jian-shi/` |
 | 5 | 阿马蒂亚·森《以自由看待发展》 | 待蒸馏 | `books/p005-yi-zi-you-kan-dai-fa-zhan/` |
 | 6 | 阿马蒂亚·森《正义的理念》 | 待蒸馏 | `books/p006-zheng-yi-de-li-nian/` |
 | 7 | 阿斯瓦斯·达摩达兰《估值》 | 待蒸馏 | `books/p007-gu-zhi/` |
