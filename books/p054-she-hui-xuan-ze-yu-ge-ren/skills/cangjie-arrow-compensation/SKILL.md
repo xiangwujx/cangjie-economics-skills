@@ -5,7 +5,7 @@ description: |
 source_book: 肯尼斯·J.阿罗《社会选择与个人价值》
 source_chapter: 第四章
 tags: [arrow, welfare, critique, cangjie]
-related_skills: [cangjie-arrow-swf, cangjie-arrow-critique, cangjie-arrow-migration]
+related_skills: [cangjie-arrow-swf, cangjie-arrow-critique]
 ---
 
 # 补偿原则：可补偿不等于社会更优

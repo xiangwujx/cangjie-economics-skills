@@ -5,7 +5,7 @@ description: |
 source_book: 阿列桑德洛·荣卡格利亚《经济思想简史》
 source_chapter: 第二节 认知贡献；第十节 问八
 tags: [roncaglia, history, rhetoric, critique, cangjie]
-related_skills: [cangjie-roncaglia-briefhistory-three-columns, cangjie-roncaglia-briefhistory-misreadings]
+related_skills: [cangjie-roncaglia-briefhistory-three-columns]
 ---
 
 # 去标签：三问拆掉一个名词

@@ -5,7 +5,7 @@ description: |
 source_book: 肯尼斯·J.阿罗《社会选择与个人价值》
 source_chapter: 第三、五章
 tags: [arrow, axioms, checklist, cangjie]
-related_skills: [cangjie-arrow-general-possibility, cangjie-arrow-iia, cangjie-arrow-migration]
+related_skills: [cangjie-arrow-general-possibility, cangjie-arrow-iia]
 ---
 
 # 五条件宪法：一份可执行的体检表

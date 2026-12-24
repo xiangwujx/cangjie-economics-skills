@@ -5,7 +5,7 @@ description: |
 source_book: 莱昂内尔·罗宾斯《经济科学的性质和意义》
 source_chapter: 第六章
 tags: [robbins, welfare, utility, cangjie]
-related_skills: [cangjie-robbins-positive-normative, cangjie-robbins-critique, cangjie-robbins-earlier-utility]
+related_skills: [cangjie-robbins-positive-normative, cangjie-robbins-critique]
 ---
 
 # 反对人际效用比较：科学管不到甲的快乐与乙的快乐

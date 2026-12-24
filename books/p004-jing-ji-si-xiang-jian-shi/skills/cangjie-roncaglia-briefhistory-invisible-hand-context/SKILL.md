@@ -5,7 +5,7 @@ description: |
 source_book: 阿列桑德洛·荣卡格利亚《经济思想简史》
 source_chapter: 第三节 论点二；第六节 最强部分；第七节 误读二
 tags: [roncaglia, history, smith, context, cangjie]
-related_skills: [cangjie-roncaglia-briefhistory-three-columns, cangjie-roncaglia-briefhistory-misreadings]
+related_skills: [cangjie-roncaglia-briefhistory-three-columns]
 ---
 
 # 以史解词：把名句放回它反驳的对象

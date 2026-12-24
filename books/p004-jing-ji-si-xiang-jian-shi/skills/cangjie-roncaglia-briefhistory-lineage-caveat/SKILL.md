@@ -5,7 +5,7 @@ description: |
 source_book: 阿列桑德洛·荣卡格利亚《经济思想简史》
 source_chapter: 第三节 论点八；第六节 最脆弱一环；第七节 前提审计
 tags: [roncaglia, history, historiography, critique, cangjie]
-related_skills: [cangjie-roncaglia-briefhistory-question-shift, cangjie-roncaglia-briefhistory-misreadings]
+related_skills: [cangjie-roncaglia-briefhistory-question-shift]
 ---
 
 # 谱系是重构：主线是编者替你画的

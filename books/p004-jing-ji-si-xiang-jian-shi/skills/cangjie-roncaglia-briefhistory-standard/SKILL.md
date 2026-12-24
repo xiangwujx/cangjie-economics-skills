@@ -5,7 +5,7 @@ description: |
 source_book: 阿列桑德洛·荣卡格利亚《经济思想简史》
 source_chapter: 第二节 主张二；第六节 框架三；第三节 论点六
 tags: [roncaglia, history, methodology, formalism, cangjie]
-related_skills: [cangjie-roncaglia-briefhistory-fulcrum, cangjie-roncaglia-briefhistory-misreadings]
+related_skills: [cangjie-roncaglia-briefhistory-fulcrum]
 ---
 
 # 方法之争，实为「什么算解释」之争

@@ -5,7 +5,7 @@ description: |
 source_book: 肯尼斯·J.阿罗《社会选择与个人价值》
 source_chapter: 第五章第三节
 tags: [arrow, proof, power, cangjie]
-related_skills: [cangjie-arrow-general-possibility, cangjie-arrow-five-conditions, cangjie-arrow-migration]
+related_skills: [cangjie-arrow-general-possibility, cangjie-arrow-five-conditions]
 ---
 
 # 关键投票人引理：找出那个翻转全局的人

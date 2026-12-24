@@ -5,7 +5,7 @@ description: |
 source_book: 肯尼斯·J.阿罗《社会选择与个人价值》
 source_chapter: 第7 节 时代边界与谱系；第10 节
 tags: [history, arrow, lineage, cangjie]
-related_skills: [cangjie-arrow-critique, cangjie-arrow-manipulation, cangjie-arrow-migration]
+related_skills: [cangjie-arrow-critique, cangjie-arrow-manipulation]
 ---
 
 # 时代边界与谱系：死局长出一整个设计产业

@@ -5,7 +5,7 @@ description: |
 source_book: 肯尼斯·J.阿罗《社会选择与个人价值》
 source_chapter: 第七章（含「单峰偏好的情形」一节）
 tags: [arrow, agenda, design, cangjie]
-related_skills: [cangjie-arrow-condorcet, cangjie-arrow-exits, cangjie-arrow-migration]
+related_skills: [cangjie-arrow-condorcet, cangjie-arrow-exits]
 ---
 
 # 单峰偏好与中位选民：域限制这块补丁有多小

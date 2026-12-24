@@ -5,7 +5,7 @@ description: |
 source_book: 莫迪利阿尼、米勒《资本成本、公司财务与投资理论》
 source_chapter: 1958 第 I 节论证
 tags: [套利, 自制杠杆, 复制, 无套利]
-related_skills: [cangjie-mm-irrelevance, cangjie-mm-legacy]
+related_skills: [cangjie-mm-irrelevance]
 ---
 
 # 套利论证：投资者能自己复制公司的杠杆
