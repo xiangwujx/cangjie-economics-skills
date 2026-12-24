@@ -95,7 +95,7 @@
 | 87 | 思拉恩·埃格特森《经济行为与制度》 | 已蒸馏 16 张 | `books/p087-jing-ji-xing-wei-yu-zhi-du/` |
 | 88 | 斯蒂芬·罗斯《套利定价理论》 | 已蒸馏 18 张 | `books/p088-tao-li-ding-jia-li-lun/` |
 | 89 | 托马斯·罗伯特·马尔萨斯《人口论》 | 已蒸馏 16 张 | `books/p089-ren-kou-lun/` |
-| 90 | 托马斯·索维尔《经济学的思维方式》 | 待蒸馏 | `books/p090-jing-ji-xue-de-si-wei-fang/` |
+| 90 | 托马斯·索维尔《经济学的思维方式》 | 已蒸馏 18 张 | `books/p090-jing-ji-xue-de-si-wei-fang/` |
 | 91 | 托马斯·C.谢林《冲突的战略》 | 待蒸馏 | `books/p091-chong-tu-de-zhan-lve/` |
 | 92 | 威廉·斯坦利·杰文斯《政治经济学理论》 | 待蒸馏 | `books/p092-zheng-zhi-jing-ji-xue-li-lun/` |
 | 93 | 乌家培—谢康—肖静华《信息经济学》 | 待蒸馏 | `books/p093-xin-xi-jing-ji-xue/` |
