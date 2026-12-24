@@ -74,7 +74,7 @@
 | 66 | 罗纳德·哈里·科斯《企业、市场与法律》 | 已蒸馏 11 张 | `books/p066-qi-ye-shi-chang-yu-fa-lv/` |
 | 67 | 罗纳德·哈里·科斯《企业的性质》 | 已蒸馏 10 张 | `books/p067-qi-ye-de-xing-zhi/` |
 | 68 | 迈克尔·伍德福德《利息与价格：货币政策理论基础》 | 已蒸馏 12 张 | `books/p068-li-xi-yu-jia-ge-huo-bi/` |
-| 69 | 迈伦·斯科尔斯《期权定价理论》 | 待蒸馏 | `books/p069-qi-quan-ding-jia-li-lun/` |
+| 69 | 迈伦·斯科尔斯《期权定价理论》 | 已蒸馏 11 张 | `books/p069-qi-quan-ding-jia-li-lun/` |
 | 70 | 米尔顿·弗里德曼、安娜·J.施瓦茨《美国货币史》 | 待蒸馏 | `books/p070-mei-guo-huo-bi-shi/` |
 | 71 | 米尔顿·弗里德曼《资本主义与自由》 | 待蒸馏 | `books/p071-zi-ben-zhu-yi-yu-zi-you/` |
 | 72 | 摩根·豪泽尔《金钱心理学》 | 待蒸馏 | `books/p072-jin-qian-xin-li-xue/` |
