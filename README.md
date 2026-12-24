@@ -117,7 +117,7 @@
 | 109 | 约瑟夫·阿洛伊斯·熊彼特《经济分析史》 | 已蒸馏 16 张 | `books/p109-jing-ji-fen-xi-shi/` |
 | 110 | 约瑟夫·阿洛伊斯·熊彼特《商业周期》 | 已蒸馏 19 张 | `books/p110-shang-ye-zhou-qi/` |
 | 111 | 约瑟夫·阿洛伊斯·熊彼特《资本主义、社会主义与民主》 | 已蒸馏 20 张 | `books/p111-zi-ben-zhu-yi-she-hui-zhu/` |
-| 112 | 约瑟夫·斯蒂格利茨《信息经济学：基本原理》 | 待蒸馏 | `books/p112-xin-xi-jing-ji-xue-ji-ben/` |
+| 112 | 约瑟夫·斯蒂格利茨《信息经济学：基本原理》 | 已蒸馏 18 张 | `books/p112-xin-xi-jing-ji-xue-ji-ben/` |
 | 113 | 詹姆斯·索罗维基《群体的智慧》 | 待蒸馏 | `books/p113-qun-ti-de-zhi-hui/` |
 | 114 | 张维迎《博弈论与信息经济学》 | 待蒸馏 | `books/p114-bo-yi-lun-yu-xin-xi-jing-ji/` |
 | 115 | 张五常《经济解释》 | 待蒸馏 | `books/p115-jing-ji-jie-shi/` |
