@@ -89,7 +89,7 @@
 | 81 | 帕特·多尔西《巴菲特的护城河》 | 已蒸馏 13 张 | `books/p081-ba-fei-te-de-hu-cheng-he/` |
 | 82 | 乔治·阿克洛夫《柠檬市场：质量不确定性与市场机制》 | 已蒸馏 15 张 | `books/p082-ning-meng-shi-chang-zhi/` |
 | 83 | 琼·罗宾逊《论马克思主义经济学》 | 已蒸馏 16 张 | `books/p083-lun-ma-ke-si-zhu-yi-jing-ji/` |
-| 84 | 琼·罗宾逊《资本积累论》 | 待蒸馏 | `books/p084-zi-ben-ji-lei-lun/` |
+| 84 | 琼·罗宾逊《资本积累论》 | 已蒸馏 15 张 | `books/p084-zi-ben-ji-lei-lun/` |
 | 85 | 让·梯若尔《产业组织理论》 | 待蒸馏 | `books/p085-chan-ye-zu-zhi-li-lun/` |
 | 86 | 热拉尔·德布鲁《价值理论》 | 待蒸馏 | `books/p086-jia-zhi-li-lun/` |
 | 87 | 思拉恩·埃格特森《经济行为与制度》 | 待蒸馏 | `books/p087-jing-ji-xing-wei-yu-zhi-du/` |
