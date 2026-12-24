@@ -13,46 +13,46 @@
 | 5 | 阿马蒂亚·森《以自由看待发展》 | 已蒸馏 10 张 | `books/p005-yi-zi-you-kan-dai-fa-zhan/` |
 | 6 | 阿马蒂亚·森《正义的理念》 | 已蒸馏 10 张 | `books/p006-zheng-yi-de-li-nian/` |
 | 7 | 阿斯瓦斯·达摩达兰《估值》 | 已蒸馏 14 张 | `books/p007-gu-zhi/` |
-| 8 | 阿维纳什·迪克西特《策略思维》 | 待蒸馏 | `books/p008-ce-lve-si-wei/` |
-| 9 | 阿西莫格鲁、罗宾逊《国家为什么会失败》 | 待蒸馏 | `books/p009-guo-jia-wei-shen-me-hui-shi/` |
-| 10 | 阿西莫格鲁、罗宾逊《自由的窄廊》 | 待蒸馏 | `books/p010-zi-you-de-zhai-lang/` |
-| 11 | 阿西莫格鲁、约翰逊《权力与进步》 | 待蒸馏 | `books/p011-quan-li-yu-jin-bu/` |
-| 12 | 埃德蒙·费尔普斯《通货膨胀政策与失业理论》 | 待蒸馏 | `books/p012-tong-huo-peng-zhang-zheng/` |
+| 8 | 阿维纳什·迪克西特《策略思维》 | 已蒸馏 11 张 | `books/p008-ce-lve-si-wei/` |
+| 9 | 阿西莫格鲁、罗宾逊《国家为什么会失败》 | 已蒸馏 12 张 | `books/p009-guo-jia-wei-shen-me-hui-shi-bai/` |
+| 10 | 阿西莫格鲁、罗宾逊《自由的窄廊》 | 已蒸馏 11 张 | `books/p010-zi-you-de-zhai-lang/` |
+| 11 | 阿西莫格鲁、约翰逊《权力与进步》 | 已蒸馏 13 张 | `books/p011-quan-li-yu-jin-bu/` |
+| 12 | 埃德蒙·费尔普斯《通货膨胀政策与失业理论》 | 已蒸馏 11 张 | `books/p012-tong-huo-peng-zhang-zheng-ce-yu-shi-ye-li-lun/` |
 | 13 | 埃里克·乔根森《纳瓦尔宝典》 | 已蒸馏 11 张 | `books/p013-na-wa-er-bao-dian/` |
-| 14 | 艾伯特·赫希曼《经济发展战略》 | 待蒸馏 | `books/p014-jing-ji-fa-zhan-zhan-lve/` |
-| 15 | 安德烈·施莱弗《并非有效的市场》 | 待蒸馏 | `books/p015-bing-fei-you-xiao-de-shi/` |
+| 14 | 艾伯特·赫希曼《经济发展战略》 | 已蒸馏 11 张 | `books/p014-jing-ji-fa-zhan-zhan-lve/` |
+| 15 | 安德烈·施莱弗《并非有效的市场》 | 已蒸馏 11 张 | `books/p015-bing-fei-you-xiao-de-shi-chang/` |
 | 16 | 奥利弗·威廉姆森《市场与层级》 | 已蒸馏 11 张 | `books/p016-shi-chang-yu-ceng-ji/` |
 | 17 | 奥利弗·威廉姆森《资本主义经济制度》 | 已蒸馏 12 张 | `books/p017-zi-ben-zhu-yi-jing-ji-zhi-du/` |
-| 18 | 奥利维尔·布兰查德《宏观经济学》 | 待蒸馏 | `books/p018-hong-guan-jing-ji-xue/` |
-| 19 | 保罗·海恩《经济学的思维方式》 | 待蒸馏 | `books/p019-jing-ji-xue-de-si-wei-fang/` |
+| 18 | 奥利维尔·布兰查德《宏观经济学》 | 已蒸馏 12 张 | `books/p018-hong-guan-jing-ji-xue/` |
+| 19 | 保罗·海恩《经济学的思维方式》 | 已蒸馏 12 张 | `books/p019-jing-ji-xue-de-si-wei-fang-shi/` |
 | 20 | 保罗·克鲁格曼《国际经济学》 | 已蒸馏 12 张 | `books/p020-guo-ji-jing-ji-xue/` |
 | 21 | 保罗·A.萨缪尔森《经济分析基础》 | 已蒸馏 11 张 | `books/p021-jing-ji-fen-xi-ji-chu/` |
 | 22 | 本杰明·格雷厄姆《聪明的投资者》 | 已蒸馏 12 张 | `books/p022-cong-ming-de-tou-zi-zhe/` |
 | 23 | 本杰明·格雷厄姆《证券分析》 | 已蒸馏 13 张 | `books/p023-zheng-quan-fen-xi/` |
-| 24 | 彼得·伯恩斯坦《与天为敌：风险探索传奇》 | 待蒸馏 | `books/p024-yu-tian-wei-di-feng-xian/` |
-| 25 | 彼得·考夫曼《穷查理宝典》 | 待蒸馏 | `books/p025-qiong-cha-li-bao-dian/` |
-| 26 | 查尔斯·P.金德尔伯格《疯狂、惊恐和崩溃》 | 待蒸馏 | `books/p026-feng-kuang-jing-kong-he/` |
-| 27 | 大卫·李嘉图《政治经济学及赋税原理》 | 待蒸馏 | `books/p027-zheng-zhi-jing-ji-xue-ji-fu/` |
-| 28 | 丹尼尔·卡尼曼等《不确定状况下的判断》 | 待蒸馏 | `books/p028-bu-que-ding-zhuang-kuang/` |
-| 29 | 道格拉斯·诺思《经济史上的结构和变革》 | 待蒸馏 | `books/p029-jing-ji-shi-shang-de-jie/` |
-| 30 | 道格拉斯·诺思《制度、制度变迁与经济绩效》 | 待蒸馏 | `books/p030-zhi-du-zhi-du-bian-qian-yu/` |
-| 31 | 蒂姆·科勒三《估值：公司价值的衡量与管理》 | 待蒸馏 | `books/p031-gu-zhi-gong-si-jia-zhi-de/` |
+| 24 | 彼得·伯恩斯坦《与天为敌：风险探索传奇》 | 已蒸馏 12 张 | `books/p024-yu-tian-wei-di/` |
+| 25 | 彼得·考夫曼《穷查理宝典》 | 已蒸馏 12 张 | `books/p025-qiong-cha-li-bao-dian/` |
+| 26 | 查尔斯·P.金德尔伯格《疯狂、惊恐和崩溃》 | 已蒸馏 13 张 | `books/p026-feng-kuang-jing-kong-he-beng-kui/` |
+| 27 | 大卫·李嘉图《政治经济学及赋税原理》 | 已蒸馏 13 张 | `books/p027-zheng-zhi-jing-ji-xue-ji-fu-shui-yuan-li/` |
+| 28 | 丹尼尔·卡尼曼等《不确定状况下的判断》 | 已蒸馏 12 张 | `books/p028-bu-que-ding-zhuang-kuang-xia-de-pan-duan/` |
+| 29 | 道格拉斯·诺思《经济史上的结构和变革》 | 已蒸馏 11 张 | `books/p029-jing-ji-shi-shang-de-jie-gou-he-bian-ge/` |
+| 30 | 道格拉斯·诺思《制度、制度变迁与经济绩效》 | 已蒸馏 12 张 | `books/p030-zhi-du-zhi-du-bian-qian-yu-jing-ji-ji-xiao/` |
+| 31 | 蒂姆·科勒三《估值：公司价值的衡量与管理》 | 已蒸馏 14 张 | `books/p031-gu-zhi-gong-si-jia-zhi-de-heng-liang-yu-guan-li/` |
 | 32 | 蒂耶利·伽鲁瓦《金钱心理学》 | 已蒸馏 11 张 | `books/p032-jin-qian-xin-li-xue/` |
-| 33 | 菲利普·费雪《怎样选择成长股》 | 待蒸馏 | `books/p033-zen-yang-xuan-ze-cheng/` |
+| 33 | 菲利普·费雪《怎样选择成长股》 | 已蒸馏 14 张 | `books/p033-zen-yang-xuan-ze-cheng-chang-gu/` |
 | 34 | 弗雷德里克·S·米什金《货币金融学》 | 已蒸馏 13 张 | `books/p034-huo-bi-jin-rong-xue/` |
-| 35 | 弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》 | 待蒸馏 | `books/p035-huo-bi-de-fei-guo-jia-hua/` |
-| 36 | 弗里德里希·奥古斯特·冯·哈耶克《价格与生产》 | 待蒸馏 | `books/p036-jia-ge-yu-sheng-chan/` |
-| 37 | 弗里德里希·奥古斯特·冯·哈耶克《通往奴役之路》 | 待蒸馏 | `books/p037-tong-wang-nu-yi-zhi-lu/` |
-| 38 | 弗里德里希·奥古斯特·冯·哈耶克《自由秩序原理》 | 待蒸馏 | `books/p038-zi-you-zhi-xu-yuan-li/` |
-| 39 | 弗里德里希·李斯特《政治经济学的国民体系》 | 待蒸馏 | `books/p039-zheng-zhi-jing-ji-xue-de/` |
-| 40 | 弗鲁博顿+芮切特《新制度经济学》 | 待蒸馏 | `books/p040-xin-zhi-du-jing-ji-xue/` |
+| 35 | 弗里德里希·奥古斯特·冯·哈耶克《货币的非国家化》 | 已蒸馏 12 张 | `books/p035-huo-bi-de-fei-guo-jia-hua/` |
+| 36 | 弗里德里希·奥古斯特·冯·哈耶克《价格与生产》 | 已蒸馏 11 张 | `books/p036-jia-ge-yu-sheng-chan/` |
+| 37 | 弗里德里希·奥古斯特·冯·哈耶克《通往奴役之路》 | 已蒸馏 13 张 | `books/p037-tong-wang-nu-yi-zhi-lu/` |
+| 38 | 弗里德里希·奥古斯特·冯·哈耶克《自由秩序原理》 | 已蒸馏 13 张 | `books/p038-zi-you-zhi-xu-yuan-li/` |
+| 39 | 弗里德里希·李斯特《政治经济学的国民体系》 | 已蒸馏 13 张 | `books/p039-zheng-zhi-jing-ji-xue-de-guo-min-ti-xi/` |
+| 40 | 弗鲁博顿+芮切特《新制度经济学》 | 已蒸馏 13 张 | `books/p040-xin-zhi-du-jing-ji-xue/` |
 | 41 | 弗农·史密斯《实验经济学》 | 已蒸馏 11 张 | `books/p041-shi-yan-jing-ji-xue/` |
-| 42 | 富兰克·H·奈特《风险、不确定性与利润》 | 待蒸馏 | `books/p042-feng-xian-bu-que-ding-xing/` |
+| 42 | 富兰克·H·奈特《风险、不确定性与利润》 | 已蒸馏 12 张 | `books/p042-feng-xian-bu-que-ding-xing-yu-li-run/` |
 | 43 | 冈纳·缪尔达尔《货币均衡论》 | 已蒸馏 11 张 | `books/p043-huo-bi-jun-heng-lun/` |
 | 44 | 古斯塔夫·卡塞尔《社会经济学理论》 | 已蒸馏 12 张 | `books/p044-she-hui-jing-ji-xue-li-lun/` |
-| 45 | 郭建龙《中央帝国的财政密码》 | 待蒸馏 | `books/p045-zhong-yang-di-guo-de-cai/` |
+| 45 | 郭建龙《中央帝国的财政密码》 | 已蒸馏 12 张 | `books/p045-zhong-yang-di-guo-de-cai-zheng-mi-ma/` |
 | 46 | 哈尔·范里安《微观经济分析》 | 已蒸馏 12 张 | `books/p046-wei-guan-jing-ji-fen-xi/` |
-| 47 | 哈尔·范里安《微观经济学：现代观点》 | 待蒸馏 | `books/p047-wei-guan-jing-ji-xue-xian/` |
+| 47 | 哈尔·范里安《微观经济学：现代观点》 | 已蒸馏 12 张 | `books/p047-wei-guan-jing-ji-xue-xian-dai-guan-dian/` |
 | 48 | 哈里·M.马科维茨《资产组合选择》 | 已蒸馏 12 张 | `books/p048-zi-chan-zu-he-xuan-ze/` |
 | 49 | 海曼·明斯基《稳定不稳定的经济》 | 已蒸馏 13 张 | `books/p049-wen-ding-bu-wen-ding-de/` |
 | 50 | 卡尔·马克思《资本论》 | 已蒸馏 14 张 | `books/p050-zi-ben-lun/` |
