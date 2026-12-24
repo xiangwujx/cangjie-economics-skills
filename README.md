@@ -121,7 +121,7 @@
 | 113 | 詹姆斯·索罗维基《群体的智慧》 | 已蒸馏 19 张 | `books/p113-qun-ti-de-zhi-hui/` |
 | 114 | 张维迎《博弈论与信息经济学》 | 已蒸馏 19 张 | `books/p114-bo-yi-lun-yu-xin-xi-jing-ji/` |
 | 115 | 张五常《经济解释》 | 已蒸馏 19 张 | `books/p115-jing-ji-jie-shi/` |
-| 116 | E.雷·坎特伯里《经济学简史》 | 待蒸馏 | `books/p116-jing-ji-xue-jian-shi/` |
+| 116 | E.雷·坎特伯里《经济学简史》 | 已蒸馏 18 张 | `books/p116-jing-ji-xue-jian-shi/` |
 | 117 | N·格里高利·曼昆《宏观经济学》 | 待蒸馏 | `books/p117-hong-guan-jing-ji-xue/` |
 | 118 | N·格里高利·曼昆《经济学原理》 | 待蒸馏 | `books/p118-jing-ji-xue-yuan-li/` |
 | 119 | W.阿瑟·刘易斯《劳动无限供给条件下的经济发展》 | 待蒸馏 | `books/p119-lao-dong-wu-xian-gong-ji/` |
