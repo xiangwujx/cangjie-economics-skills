@@ -107,7 +107,7 @@
 | 99 | 伊斯雷尔·柯兹纳《竞争与企业家精神》 | 已蒸馏 16 张 | `books/p099-jing-zheng-yu-qi-ye-jia/` |
 | 100 | 尤金·法玛《有效市场假设》 | 已蒸馏 15 张 | `books/p100-you-xiao-shi-chang-jia-she/` |
 | 101 | 约翰·冯·诺伊曼等《博弈论与经济行为》 | 已蒸馏 16 张 | `books/p101-bo-yi-lun-yu-jing-ji-xing/` |
-| 102 | 约翰·理查德·希克斯《价值与资本》 | 待蒸馏 | `books/p102-jia-zhi-yu-zi-ben/` |
+| 102 | 约翰·理查德·希克斯《价值与资本》 | 已蒸馏 18 张 | `books/p102-jia-zhi-yu-zi-ben/` |
 | 103 | 约翰·理查德·希克斯《凯恩斯经济学批判》 | 待蒸馏 | `books/p103-kai-en-si-jing-ji-xue-pi-pan/` |
 | 104 | 约翰·梅纳德·凯恩斯《就业、利息和货币通论》 | 待蒸馏 | `books/p104-jiu-ye-li-xi-he-huo-bi-tong/` |
 | 105 | 约翰·纳什《非合作博弈》 | 待蒸馏 | `books/p105-fei-he-zuo-bo-yi/` |
