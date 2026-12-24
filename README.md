@@ -111,7 +111,7 @@
 | 103 | 约翰·理查德·希克斯《凯恩斯经济学批判》 | 已蒸馏 16 张 | `books/p103-kai-en-si-jing-ji-xue-pi-pan/` |
 | 104 | 约翰·梅纳德·凯恩斯《就业、利息和货币通论》 | 已蒸馏 18 张 | `books/p104-jiu-ye-li-xi-he-huo-bi-tong/` |
 | 105 | 约翰·纳什《非合作博弈》 | 已蒸馏 17 张 | `books/p105-fei-he-zuo-bo-yi/` |
-| 106 | 约翰·斯图亚特·穆勒《政治经济学原理》 | 待蒸馏 | `books/p106-zheng-zhi-jing-ji-xue-yuan/` |
+| 106 | 约翰·斯图亚特·穆勒《政治经济学原理》 | 已蒸馏 17 张 | `books/p106-zheng-zhi-jing-ji-xue-yuan/` |
 | 107 | 约翰·R.希克斯《经济史理论》 | 待蒸馏 | `books/p107-jing-ji-shi-li-lun/` |
 | 108 | 约瑟夫·阿洛伊斯·熊彼特《经济发展理论》 | 待蒸馏 | `books/p108-jing-ji-fa-zhan-li-lun/` |
 | 109 | 约瑟夫·阿洛伊斯·熊彼特《经济分析史》 | 待蒸馏 | `books/p109-jing-ji-fen-xi-shi/` |
