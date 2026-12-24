@@ -585,11 +585,12 @@
  },
  {
   "idx": "p074",
-  "dir": "p074-mu-lu-suo-yin",
+  "dir": null,
   "label": "《目录索引》",
   "author": "",
   "title": "目录索引",
-  "src": "目录索引.md"
+  "src": "目录索引.md",
+  "note": "源稿清单，非著作，不计册"
  },
  {
   "idx": "p075",
