@@ -99,7 +99,7 @@
 | 91 | 托马斯·C.谢林《冲突的战略》 | 已蒸馏 16 张 | `books/p091-chong-tu-de-zhan-lve/` |
 | 92 | 威廉·斯坦利·杰文斯《政治经济学理论》 | 已蒸馏 16 张 | `books/p092-zheng-zhi-jing-ji-xue-li-lun/` |
 | 93 | 乌家培—谢康—肖静华《信息经济学》 | 已蒸馏 17 张 | `books/p093-xin-xi-jing-ji-xue/` |
-| 94 | 西奥多·W.舒尔茨《教育的经济价值》 | 待蒸馏 | `books/p094-jiao-yu-de-jing-ji-jia-zhi/` |
+| 94 | 西奥多·W.舒尔茨《教育的经济价值》 | 已蒸馏 16 张 | `books/p094-jiao-yu-de-jing-ji-jia-zhi/` |
 | 95 | 小罗伯特·卢卡斯《经济周期理论研究》 | 待蒸馏 | `books/p095-jing-ji-zhou-qi-li-lun-yan/` |
 | 96 | 亚当·斯密《国富论》 | 待蒸馏 | `books/p096-guo-fu-lun/` |
 | 97 | 亚当·斯密《国民财富的性质和原因的研究》 | 待蒸馏 | `books/p097-guo-min-cai-fu-de-xing-zhi/` |
