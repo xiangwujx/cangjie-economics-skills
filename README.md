@@ -87,7 +87,7 @@
 | 79 | 欧根·冯·庞巴维克《资本实证论》 | 已蒸馏 13 张 | `books/p079-zi-ben-shi-zheng-lun/` |
 | 80 | 欧文·费雪《利息理论》 | 已蒸馏 13 张 | `books/p080-li-xi-li-lun/` |
 | 81 | 帕特·多尔西《巴菲特的护城河》 | 已蒸馏 13 张 | `books/p081-ba-fei-te-de-hu-cheng-he/` |
-| 82 | 乔治·阿克洛夫《柠檬市场：质量不确定性与市场机制》 | 待蒸馏 | `books/p082-ning-meng-shi-chang-zhi/` |
+| 82 | 乔治·阿克洛夫《柠檬市场：质量不确定性与市场机制》 | 已蒸馏 15 张 | `books/p082-ning-meng-shi-chang-zhi/` |
 | 83 | 琼·罗宾逊《论马克思主义经济学》 | 待蒸馏 | `books/p083-lun-ma-ke-si-zhu-yi-jing-ji/` |
 | 84 | 琼·罗宾逊《资本积累论》 | 待蒸馏 | `books/p084-zi-ben-ji-lei-lun/` |
 | 85 | 让·梯若尔《产业组织理论》 | 待蒸馏 | `books/p085-chan-ye-zu-zhi-li-lun/` |
