@@ -115,7 +115,7 @@
 | 107 | 约翰·R.希克斯《经济史理论》 | 已蒸馏 18 张 | `books/p107-jing-ji-shi-li-lun/` |
 | 108 | 约瑟夫·阿洛伊斯·熊彼特《经济发展理论》 | 已蒸馏 18 张 | `books/p108-jing-ji-fa-zhan-li-lun/` |
 | 109 | 约瑟夫·阿洛伊斯·熊彼特《经济分析史》 | 已蒸馏 16 张 | `books/p109-jing-ji-fen-xi-shi/` |
-| 110 | 约瑟夫·阿洛伊斯·熊彼特《商业周期》 | 待蒸馏 | `books/p110-shang-ye-zhou-qi/` |
+| 110 | 约瑟夫·阿洛伊斯·熊彼特《商业周期》 | 已蒸馏 19 张 | `books/p110-shang-ye-zhou-qi/` |
 | 111 | 约瑟夫·阿洛伊斯·熊彼特《资本主义、社会主义与民主》 | 待蒸馏 | `books/p111-zi-ben-zhu-yi-she-hui-zhu/` |
 | 112 | 约瑟夫·斯蒂格利茨《信息经济学：基本原理》 | 待蒸馏 | `books/p112-xin-xi-jing-ji-xue-ji-ben/` |
 | 113 | 詹姆斯·索罗维基《群体的智慧》 | 待蒸馏 | `books/p113-qun-ti-de-zhi-hui/` |
