@@ -5,7 +5,7 @@ description: |
 source_book: 诺斯、托马斯《西方世界的兴起》
 source_chapter: 第七节／学术争议谱系
 tags: [批判, 无标度, 布伦纳, 加州学派]
-related_skills: [cangjie-west-critiques-2, cangjie-west-north-paradox]
+related_skills: [cangjie-west-misreadings, cangjie-west-north-paradox]
 ---
 
 # 三重审判：无标度、重言式、创新脱钩
@@ -53,7 +53,7 @@ related_skills: [cangjie-west-critiques-2, cangjie-west-north-paradox]
 
 ## 相关 Skills
 
-- `cangjie-west-critiques-2`
+- `cangjie-west-misreadings`
 - `cangjie-west-north-paradox`
 
 ## 审计信息
