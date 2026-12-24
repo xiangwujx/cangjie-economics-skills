@@ -101,7 +101,7 @@
 | 93 | 乌家培—谢康—肖静华《信息经济学》 | 已蒸馏 17 张 | `books/p093-xin-xi-jing-ji-xue/` |
 | 94 | 西奥多·W.舒尔茨《教育的经济价值》 | 已蒸馏 16 张 | `books/p094-jiao-yu-de-jing-ji-jia-zhi/` |
 | 95 | 小罗伯特·卢卡斯《经济周期理论研究》 | 已蒸馏 17 张 | `books/p095-jing-ji-zhou-qi-li-lun-yan/` |
-| 96 | 亚当·斯密《国富论》 | 待蒸馏 | `books/p096-guo-fu-lun/` |
+| 96 | 亚当·斯密《国富论》 | 已蒸馏 18 张 | `books/p096-guo-fu-lun/` |
 | 97 | 亚当·斯密《国民财富的性质和原因的研究》 | 待蒸馏 | `books/p097-guo-min-cai-fu-de-xing-zhi/` |
 | 98 | 亚历山大·格申克龙《经济落后的历史透视》 | 待蒸馏 | `books/p098-jing-ji-luo-hou-de-li-shi/` |
 | 99 | 伊斯雷尔·柯兹纳《竞争与企业家精神》 | 待蒸馏 | `books/p099-jing-zheng-yu-qi-ye-jia/` |
