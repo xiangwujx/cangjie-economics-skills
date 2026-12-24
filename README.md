@@ -83,7 +83,7 @@
 | 75 | 穆雷·罗斯巴德《人、经济与国家》 | 已蒸馏 12 张 | `books/p075-ren-jing-ji-yu-guo-jia/` |
 | 76 | 纳尔逊、温特《经济变迁的演化理论》 | 已蒸馏 12 张 | `books/p076-jing-ji-bian-qian-de-yan/` |
 | 77 | 纳西姆·尼古拉斯·塔勒布《反脆弱：从不确定性中获益》 | 已蒸馏 15 张 | `books/p077-fan-cui-ruo-cong-bu-que/` |
-| 78 | 诺斯、托马斯《西方世界的兴起》 | 待蒸馏 | `books/p078-xi-fang-shi-jie-de-xing-qi/` |
+| 78 | 诺斯、托马斯《西方世界的兴起》 | 已蒸馏 14 张 | `books/p078-xi-fang-shi-jie-de-xing-qi/` |
 | 79 | 欧根·冯·庞巴维克《资本实证论》 | 待蒸馏 | `books/p079-zi-ben-shi-zheng-lun/` |
 | 80 | 欧文·费雪《利息理论》 | 待蒸馏 | `books/p080-li-xi-li-lun/` |
 | 81 | 帕特·多尔西《巴菲特的护城河》 | 待蒸馏 | `books/p081-ba-fei-te-de-hu-cheng-he/` |
