@@ -124,7 +124,7 @@
 | 116 | E.雷·坎特伯里《经济学简史》 | 已蒸馏 18 张 | `books/p116-jing-ji-xue-jian-shi/` |
 | 117 | N·格里高利·曼昆《宏观经济学》 | 已蒸馏 18 张 | `books/p117-hong-guan-jing-ji-xue/` |
 | 118 | N·格里高利·曼昆《经济学原理》 | 已蒸馏 18 张 | `books/p118-jing-ji-xue-yuan-li/` |
-| 119 | W.阿瑟·刘易斯《劳动无限供给条件下的经济发展》 | 待蒸馏 | `books/p119-lao-dong-wu-xian-gong-ji/` |
+| 119 | W.阿瑟·刘易斯《劳动无限供给条件下的经济发展》 | 已蒸馏 19 张 | `books/p119-lao-dong-wu-xian-gong-ji/` |
 
 共 119 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\经济学与金融\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
