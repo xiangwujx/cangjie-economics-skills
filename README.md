@@ -76,7 +76,7 @@
 | 68 | 迈克尔·伍德福德《利息与价格：货币政策理论基础》 | 已蒸馏 12 张 | `books/p068-li-xi-yu-jia-ge-huo-bi/` |
 | 69 | 迈伦·斯科尔斯《期权定价理论》 | 已蒸馏 11 张 | `books/p069-qi-quan-ding-jia-li-lun/` |
 | 70 | 米尔顿·弗里德曼、安娜·J.施瓦茨《美国货币史》 | 已蒸馏 12 张 | `books/p070-mei-guo-huo-bi-shi/` |
-| 71 | 米尔顿·弗里德曼《资本主义与自由》 | 待蒸馏 | `books/p071-zi-ben-zhu-yi-yu-zi-you/` |
+| 71 | 米尔顿·弗里德曼《资本主义与自由》 | 已蒸馏 12 张 | `books/p071-zi-ben-zhu-yi-yu-zi-you/` |
 | 72 | 摩根·豪泽尔《金钱心理学》 | 待蒸馏 | `books/p072-jin-qian-xin-li-xue/` |
 | 73 | 莫迪利阿尼、米勒《资本成本、公司财务与投资理论》 | 待蒸馏 | `books/p073-zi-ben-cheng-ben-gong-si/` |
 | 74 | 《目录索引》 | 待蒸馏 | `books/p074-mu-lu-suo-yin/` |
