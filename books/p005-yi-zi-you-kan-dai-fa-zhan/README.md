@@ -1,9 +1,13 @@
-# 阿马蒂亚·森《以自由看待发展》 · 仓颉 Skill 项目
+# 阿马蒂亚·森《以自由看待发展》· 仓颉 Skill 项目
 
-- 源稿：`阿马蒂亚·森《以自由看待发展》LY.md`（名著简牍 · 经济学与金融卷）
-- 编号：`p005`
-- 作者：阿马蒂亚·森
-- 卡片：10 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原著锚点转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 边界提示：本册卡片把原著论证与其当代迁移分开；涉及投资、信贷、政策实务的步骤只是分析框架，不构成建议。
-- 蒸馏日期：2026-12-24
+- 编号：P005
+- 作者：Amartya Sen（阿马蒂亚·森）
+- 原著：*Development as Freedom*
+- 初版：New York: Alfred A. Knopf, 1999，366页，ISBN 0-375-40619-0
+- 辅助版本：Oxford University Press, 2001 paperback
+- 本轮底本范围：官方OUP书页、正式目录、1999年版书目信息及可访问的作者论述节选
+- 本轮核心卡片：10
+- 状态：10张核心方法卡已重蒸馏；全文获取限制见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 索引：[SKILL-INDEX.md](SKILL-INDEX.md)
+- 项目级评价工具：[EDITORIAL-FRAMEWORK.md](EDITORIAL-FRAMEWORK.md)
+- 方法纪律：区分功能实现、可行能力、福祉、主体性、过程自由与工具性自由；不把能力方法简化为收入指标或固定清单。
