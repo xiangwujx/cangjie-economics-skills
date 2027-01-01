@@ -1,17 +1,19 @@
-# 阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》 · Skill 索引
+# 《贫穷的本质》· Skill 索引
 
-- 源稿：`阿比吉特·班纳吉、埃斯特·迪弗洛《贫穷的本质》LY.md`
-- 卡片数：10
+- 编号：P001
+- 原著：*Poor Economics*（2011年英文初版）
+- 核心 Skill：8
+- 原书版本与文本覆盖边界：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 方法主题 | 原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-banerjee-poorecon-trap-test` | 先测曲线，再谈「贫穷陷阱」 | 当有人把任何贫困都说成「陷阱」时，先用临界点与明日收入曲线做一次判定。 |
-| 2 | `cangjie-banerjee-poorecon-belief-wait` | 免费且有效，为何不用：信息—信念的观望闭环 | 当一项有效服务摆在那里却没人用，先查因果可见度与失败代价，不要先怪「不重视」。 |
-| 3 | `cangjie-banerjee-poorecon-barefoot-hedge` | 赤脚的对冲基金经理：保守不是天性，是没有保险 | 当农户不敢用新技术、不敢多施肥时，先算他一次失败会不会清零，再谈「进取」。 |
-| 4 | `cangjie-banerjee-poorecon-friction-first` | 降摩擦优于改偏好 | 当一个好行为推不动时，先改价格、距离、手续与默认项，而不是先做思想工作。 |
-| 5 | `cangjie-banerjee-poorecon-learn-not-enroll` | 教育的关键在学习，不在入学 | 当入学率上去了、成绩没上去时，查课程难度与学生实际水平的匹配。 |
-| 6 | `cangjie-banerjee-poorecon-small-step-trial` | 试点—复制：把大方案切成可检验的小步 | 当一个方案无法整体验证时，先在一个小组做带对照的小试验，再按「对谁有效」扩。 |
-| 7 | `cangjie-banerjee-poorecon-six-step-reading` | 六步还原法：把故事读成带条件的命题 | 读任何一篇「有效／无效」的实证材料，按定命题—看证据—辨靶心—算代价—查边界—落干预走一遍。 |
-| 8 | `cangjie-banerjee-poorecon-field-first-reading` | 本书专属五步：定位场域—抽摩擦—查样本—设反例—写试点 | 读《贫穷的本质》一类田野实证书，先判该章属「个体选择」还是「制度约束」，再抽出该章认定的关键摩擦。 |
-| 9 | `cangjie-banerjee-poorecon-constraint-power-gap` | 网络的断点：说清了约束，没说清谁维持约束 | 当一份诊断只谈「穷人面对什么约束」，却要直接跳到政策建议时，先补「谁从现状中获益」这一层。 |
-| 10 | `cangjie-banerjee-poorecon-layered-doubt-table` | 分层存疑：把一本书读成一组带条件的判断 | 读完一本实证著作，按命题、机制、方法、政策、意义、边界六层各写一句判断与保留意见。 |
+| 1 | `cangjie-banerjee-poorecon-field-theory-data-loop` | 用田野观察、经济理论与数据检验形成迭代研究闭环 | 作者前言；全书各章 |
+| 2 | `cangjie-banerjee-poorecon-trap-test` | 先检验动态收入曲线，再判断是否存在贫困陷阱 | 第一章《Think Again, Again》 |
+| 3 | `cangjie-banerjee-poorecon-belief-wait` | 解释有效服务的低使用率：检查信念、预期与学习成本 | 第三章《Low-Hanging Fruit for Better (Global) Health?》 |
+| 4 | `cangjie-banerjee-poorecon-friction-first` | 先检查交易摩擦与默认设置，再判断是否需要改变偏好 | 第三章健康服务使用；第八章储蓄 |
+| 5 | `cangjie-banerjee-poorecon-barefoot-hedge` | 从风险暴露和保险缺口解释贫困家庭的保守选择 | 第六章《Barefoot Hedge-Fund Managers》 |
+| 6 | `cangjie-banerjee-poorecon-learn-not-enroll` | 用学习结果而非入学人数评价教育干预 | 第四章《Top of the Class》 |
+| 7 | `cangjie-banerjee-poorecon-microcredit-not-miracle` | 按产品设计、借款人异质性与结果指标评估小额信贷 | 第七章《The Men from Kabul and the Eunuchs of India》 |
+| 8 | `cangjie-banerjee-poorecon-small-step-trial` | 把政策主张拆成可识别的干预，再评估效果与外部效度 | 第一章研究方法讨论；第三、四章干预案例；第十章《Policies, Politics》 |
+
+八张卡覆盖田野—理论—数据迭代、贫困陷阱检验、健康服务采用、交易摩擦、风险与保险、教育学习、小额信贷和政策实验。项目级阅读流程与结构性批评另见 [EDITORIAL-FRAMEWORK.md](EDITORIAL-FRAMEWORK.md)。
