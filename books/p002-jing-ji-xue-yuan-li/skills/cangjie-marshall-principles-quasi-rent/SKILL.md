@@ -1,7 +1,7 @@
 ---
 name: cangjie-marshall-principles-quasi-rent
 description: |
-  按供给调整所需时间区分准租与长期成本。依据Alfred Marshall《Principles of Economics》第五篇第八至第九章；第六篇相关分配讨论。适用于微观经济分析、产业组织、价格理论和福利评估。
+  按供给调整所需时间区分准租与长期成本。依据Alfred Marshall《Principles of Economics》第六篇第六至第九章，尤其劳动、资本与企业收入的短期分析。适用于微观经济分析、产业组织、价格理论和福利评估。
 source_book: Alfred Marshall, Principles of Economics (1890)
 source_chapter: 第五篇第八至第九章；第六篇相关分配讨论
 tags: [marshall, economics, microeconomics, economic-method, cangjie]
