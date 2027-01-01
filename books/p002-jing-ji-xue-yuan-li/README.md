@@ -1,9 +1,12 @@
-# 阿尔弗雷德·马歇尔《经济学原理》 · 仓颉 Skill 项目
+# 阿尔弗雷德·马歇尔《经济学原理》· 仓颉 Skill 项目
 
-- 源稿：`阿尔弗雷德·马歇尔《经济学原理》Y.md`（名著简牍 · 经济学与金融卷）
-- 编号：`p002`
-- 作者：阿尔弗雷德·马歇尔
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原著锚点转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 边界提示：本册卡片把原著论证与其当代迁移分开；涉及投资、信贷、政策实务的步骤只是分析框架，不构成建议。
-- 蒸馏日期：2026-12-24
+- 编号：P002
+- 作者：Alfred Marshall（阿尔弗雷德·马歇尔）
+- 原著：*Principles of Economics*
+- 本轮底本：London: Macmillan, 1890年英文初版；Internet Archive全文扫描与OCR
+- 初版结构：六篇（Books I–VI），共48章
+- 本轮核心卡片：11
+- 状态：11张核心卡已重蒸馏；初版术语和章节纠错见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 索引：[SKILL-INDEX.md](SKILL-INDEX.md)
+- 项目级分析工具：[EDITORIAL-FRAMEWORK.md](EDITORIAL-FRAMEWORK.md)
+- 方法纪律：以1890年初版为准；不把后期版本的术语、比喻和章节页码倒套到初版。
