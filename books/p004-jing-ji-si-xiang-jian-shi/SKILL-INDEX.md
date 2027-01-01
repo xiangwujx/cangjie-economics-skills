@@ -1,17 +1,19 @@
-# 阿列桑德洛·荣卡格利亚《经济思想简史》 · Skill 索引
+# 阿列桑德洛·荣卡格利亚《经济思想简史》· Skill 索引
 
-- 源稿：`阿列桑德洛·荣卡格利亚《经济思想简史》SY.md`
-- 卡片数：10
+- 编号：P004
+- 原始版本：*La ricchezza delle idee*（意大利文，2001）
+- 工作版本：*The Wealth of Ideas*（作者自译并增补，2005）
+- 核心 Skill：7
+- 语言版本与文本覆盖边界：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 方法主题 | 原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-roncaglia-briefhistory-three-columns` | 三栏读法：问题、答案、前提 | 读一个陌生学派或一份政策文件，半小时内填三栏：他要解释什么、他的主张是什么、这主张靠什么前提成立。 |
-| 2 | `cangjie-roncaglia-briefhistory-fulcrum` | 支点模型：吵不出结果，是因为支点不同 | 一场争论久吵不决，先找双方默认共享的假设（人性、市场、政府、时间尺度），而不是继续加数据。 |
-| 3 | `cangjie-roncaglia-briefhistory-five-steps` | 五步读一个主张：找对手—提问题—拆前提—排谱系—定移植 | 拿到一个理论或政策主张，按五步走完，最后落到「照做、改造后做、还是先做基础」。 |
-| 4 | `cangjie-roncaglia-briefhistory-question-shift` | 换了答案，还是换了问题 | 判断一个「革命」的分量，看它是给旧问题换了答案，还是换了一个问题。 |
-| 5 | `cangjie-roncaglia-briefhistory-invisible-hand-context` | 以史解词：把名句放回它反驳的对象 | 遇到一句被反复引用的名言，先查它当初在反驳谁，再决定能不能拿它当普遍主张。 |
-| 6 | `cangjie-roncaglia-briefhistory-distribution` | 分配先于价格：先问产出怎么分 | 分析一个地方的经济问题，先问产出在各集团间怎么分，再问价格怎么定。 |
-| 7 | `cangjie-roncaglia-briefhistory-standard` | 方法之争，实为「什么算解释」之争 | 争论要不要用数学、要不要假设理性人时，先问：这套工具能答哪类问题，不能答哪类。 |
-| 8 | `cangjie-roncaglia-briefhistory-lineage-caveat` | 谱系是重构：主线是编者替你画的 | 读到一条漂亮的思想主线时，先查被写薄的是谁，再决定要不要接受这条线。 |
-| 9 | `cangjie-roncaglia-briefhistory-six-step` | 六步还原：从一句主张走到一条边界 | 要判断一个「集中化」「融合化」类主张，按语境—问题—论证—谱系—支点—边界六步还原。 |
-| 10 | `cangjie-roncaglia-briefhistory-label-immunity` | 去标签：三问拆掉一个名词 | 听到「某某主义者」「某某化」，用三问拆：他在反驳谁、要解释什么、答案靠什么前提。 |
+| 1 | `cangjie-roncaglia-briefhistory-three-columns` | 重建经济理论的概念基础：问题、答案与前提 | 作者序言；第一章 |
+| 2 | `cangjie-roncaglia-briefhistory-question-shift` | 辨认理论革命究竟改变了答案还是改变了问题 | 第一章；第十、十二、十四、十六章 |
+| 3 | `cangjie-roncaglia-briefhistory-invisible-hand-context` | 把经典名句放回它所回应的历史论辩 | 第五章亚当·斯密；第一章 |
+| 4 | `cangjie-roncaglia-briefhistory-distribution` | 比较主观稀缺—效用路径与客观成本—剩余路径 | 作者序言；第十、十一、十三、十四、十六章 |
+| 5 | `cangjie-roncaglia-briefhistory-standard` | 比较方法论时，先问它能解释什么、不能解释什么 | 第一、十七、十八章 |
+| 6 | `cangjie-roncaglia-briefhistory-lineage-caveat` | 重建非线性思想谱系，防止把历史写成单线进步 | 作者序言；第一、十七章 |
+| 7 | `cangjie-roncaglia-briefhistory-history-as-critical-tool` | 用思想史检验当代理论的隐含前提与适用边界 | 作者序言；第一、十八章 |
+
+七张卡覆盖概念基础重建、问题转向、历史语境、主客观分析路径、方法比较、非线性谱系和思想史的当代批判用途。五步/六步阅读表与标签拆解法属于项目工具，不是作者明示的方法。
