@@ -1,17 +1,21 @@
-# 阿马蒂亚·森《以自由看待发展》 · Skill 索引
+# 阿马蒂亚·森《以自由看待发展》· Skill 索引
 
-- 源稿：`阿马蒂亚·森《以自由看待发展》LY.md`
-- 卡片数：10
+- 编号：P005
+- 原著：*Development as Freedom*（1999年英文初版）
+- 核心 Skill：10
+- 版本与文本覆盖边界：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 方法主题 | 原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-sen-freedom-development-dual-role` | 自由既是目的，也是手段 | 评估一个项目或一项政策时，同时问两句：它扩大了人的选择吗？它靠哪些自由来推动？ |
-| 2 | `cangjie-sen-freedom-development-capability-space` | 评价空间：从收入到可行能力 | 别问给了什么，问人实际能做什么；同样一辆自行车，在不同人手里是不同的自由。 |
-| 3 | `cangjie-sen-freedom-development-five-freedoms` | 五种工具性自由：不是清单，是关联网 | 设计一项治理方案时，把政治自由、经济条件、社会机会、透明性、防护性保障五条一起过一遍，看缺哪一条会让其余失效。 |
-| 4 | `cangjie-sen-freedom-development-poverty-capability` | 贫困是可行能力被剥夺 | 衡量贫困时，除了收入线，再问：吃饱、就医、上学、参与社会这四件事，人实际做得到吗。 |
-| 5 | `cangjie-sen-freedom-development-agency` | 福利之外，还有主体地位 | 帮一个人过得好，和让一个人能自己决定怎么过，是两件事；发展要同时做这两件。 |
-| 6 | `cangjie-sen-freedom-development-information-basis` | 信息基础：理论之争常是信息之争 | 两套评价打得不可开交时，先列出各自用了哪些信息、漏了哪些信息。 |
-| 7 | `cangjie-sen-freedom-development-process-opportunity` | 过程与机会：两轨都要看 | 评价一项安排，既看结果好不好，也看人有没有真的参与选择。 |
-| 8 | `cangjie-sen-freedom-development-famine` | 饥荒不是粮食不够，是权利失败 | 出现食物短缺时，先查谁失去了获取粮食的权利（就业、价格、转移、救助），而不是先算总产量。 |
-| 9 | `cangjie-sen-freedom-development-market-state` | 市场、国家与社会：按问题配机制 | 别在「市场好还是政府好」上站队，先问这个具体问题的失灵出在哪一层，再由哪一层接手。 |
-| 10 | `cangjie-sen-freedom-development-operational-gap` | 可行能力的度量缺口：框架好，指标难 | 用可行能力做评价时，必须自己补上三件事：能力清单、权重、以及冲突时的取舍规则。 |
+| 1 | `cangjie-sen-freedom-development-dual-role` | 把自由同时作为发展的目的与实现手段 | 导论；第一章；第二章 |
+| 2 | `cangjie-sen-freedom-development-capability-space` | 用可行能力而非资源占有评价真实机会 | 第一章；第四章 |
+| 3 | `cangjie-sen-freedom-development-five-freedoms` | 用五种工具性自由检查制度间的相互支持 | 第二章；第五至第七章；第十二章 |
+| 4 | `cangjie-sen-freedom-development-poverty-capability` | 把贫困识别为基本可行能力的剥夺 | 第四章；第七章；第九章 |
+| 5 | `cangjie-sen-freedom-development-agency` | 区分个人福祉与行动者主体性 | 第一章；第八章；第十二章 |
+| 6 | `cangjie-sen-freedom-development-information-basis` | 审查评价结论所依赖的信息基础及其排除项 | 第三章；第十一章 |
+| 7 | `cangjie-sen-freedom-development-process-opportunity` | 同时评价自由的过程面与机会面 | 第一章；第六章；第十一章 |
+| 8 | `cangjie-sen-freedom-development-famine` | 用交换权利与获取能力分析饥荒 | 第七章；第二章 |
+| 9 | `cangjie-sen-freedom-development-market-state` | 把市场、国家与社会机会作为互补制度分析 | 第五章；第六章；第十二章 |
+| 10 | `cangjie-sen-freedom-development-operational-gap` | 通过公共讨论确定重要能力、权重与评价规则 | 第三章；第十一章；第十二章 |
+
+十张卡覆盖自由的目的与手段、可行能力、工具性自由、贫困、主体性、信息基础、过程/机会、饥荒权利、制度互补及能力评价的公共推理。
