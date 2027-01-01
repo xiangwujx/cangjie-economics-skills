@@ -1,19 +1,23 @@
-# 阿尔弗雷德·马歇尔《经济学原理》 · Skill 索引
+# 阿尔弗雷德·马歇尔《经济学原理》· Skill 索引
 
-- 源稿：`阿尔弗雷德·马歇尔《经济学原理》Y.md`
-- 卡片数：12
+- 编号：P002
+- 原著：*Principles of Economics*（1890年初版）
+- 结构：六篇、48章
+- 核心 Skill：11
+- 初版文本、术语和版本差异：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 方法主题 | 原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-marshall-principles-scissors` | 剪刀均衡：别争哪片刀刃剪纸 | 当一场争论死咬「价格由成本决定还是由效用决定」时，把两边同时放上桌，改问时间尺度。 |
-| 2 | `cangjie-marshall-principles-time-periods` | 先问时间：市场期、短期、长期 | 分析任何价格或决策，第一句先问「在哪个时间尺度上」，因为不同时段由不同的刀刃主导。 |
-| 3 | `cangjie-marshall-principles-marginal-everyday` | 边际的日常版：看「再多一单位」 | 决策时别看平均值，看再多投入一单位会带来什么、成本多少，在相等处停下。 |
-| 4 | `cangjie-marshall-principles-consumer-surplus` | 剩余思维：成交不等于刚刚好 | 谈判与定价时记住：对方愿付高于成交价，那段差额就是可被创造的福利空间。 |
-| 5 | `cangjie-marshall-principles-organization-factor` | 组织即要素：协作结构不是背景 | 评估一个团队或一家企业时，把分工与协调方式当作独立变量计入，而不是当背景条件。 |
-| 6 | `cangjie-marshall-principles-external-economies` | 外部经济：产业可以比企业更有效率 | 当一个行业的集群效应明显、单家企业却做不出规模时，把「产业规模」而非「企业规模」当作成本下降的来源。 |
-| 7 | `cangjie-marshall-principles-representative-firm` | 代表性企业是分析拐杖，不是现实 | 当一个行业分析用「典型企业」代表全体时，先问这个典型是否存在、成本曲线是否真的向下。 |
-| 8 | `cangjie-marshall-principles-quasi-rent` | 准租：短期里固定要素拿的是租 | 当一个专用设备、特殊技能或稀缺岗位在短期内获得高报酬时，先分清那是租还是成本。 |
-| 9 | `cangjie-marshall-principles-equilibrium-procedure` | 均衡分析五步程序：从固定条件到福利评估 | 遇到一个价格或配置问题，按「固定其他条件—分时段—搭两刃—定交点—评福利」走一遍。 |
-| 10 | `cangjie-marshall-principles-no-jump` | 自然不做跳跃：连续性既是世界观也是方法 | 当一个判断把变化描绘成突变或断裂时，先找那条连续的渐变链，再决定断裂是否真的存在。 |
-| 11 | `cangjie-marshall-principles-growth-ethics` | 增长的道德终点：红利如何流向工人 | 评估一项增长或产业政策时，最后一问必须是：红利通过什么渠道流到普通劳动者手里。 |
-| 12 | `cangjie-marshall-principles-premise-audit` | 前提审计：ceteris paribus 的代价 | 用任何局部均衡结论前，先列出被「其他条件不变」固定掉的东西，因为风险常在那些被固定的项里。 |
+| 1 | `cangjie-marshall-principles-method-of-tendencies` | 把经济规律理解为有条件的趋势，而非伦理命令 | 作者序言；第一篇第一章 |
+| 2 | `cangjie-marshall-principles-no-jump` | 用连续性原则避免人为制造绝对分类 | 作者序言；第三篇、第四篇与第五篇 |
+| 3 | `cangjie-marshall-principles-time-periods` | 先确定分析时段，再判断供需力量与正常价格 | 作者序言；第五篇第五至第七章 |
+| 4 | `cangjie-marshall-principles-marginal-everyday` | 用边际变化分析下一单位的收益与代价 | 第三篇第三至第六章；第五篇需求分析 |
+| 5 | `cangjie-marshall-principles-demand-supply-joint` | 用需求与供给的相互作用解释价格形成 | 第五篇第三章；第五篇第五至第七章 |
+| 6 | `cangjie-marshall-principles-consumer-surplus` | 用消费者租（Consumers’ Rent）估计支付意愿与实际支出的差额 | 第三篇第六章 |
+| 7 | `cangjie-marshall-principles-external-economies` | 区分企业内部规模经济与产业外部经济 | 第四篇第九至第十一章 |
+| 8 | `cangjie-marshall-principles-organization-factor` | 把组织能力纳入生产分析，而非当作背景条件 | 第四篇第一至第三章；第四篇第九至第十一章 |
+| 9 | `cangjie-marshall-principles-representative-firm` | 把代表性企业作为动态产业分析的理论工具 | 第四篇第九至第十一章，尤其第十一章 |
+| 10 | `cangjie-marshall-principles-quasi-rent` | 按供给调整所需时间区分准租与长期成本 | 第六篇第六至第九章 |
+| 11 | `cangjie-marshall-principles-growth-ethics` | 以国民收入分配和劳动者生活条件评价经济进步 | 第六篇第四至第十三章 |
+
+本轮将“剪刀两刃”比喻卡改为1890年初版可核实的需求—供给共同决定分析；原版使用“Consumers’ Rent”一词，后世通常称消费者剩余。项目自建均衡流程和前提审计另列项目框架，不归为Marshall原方法。
