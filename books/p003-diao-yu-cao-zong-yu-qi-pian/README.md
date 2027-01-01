@@ -1,9 +1,12 @@
-# 阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》 · 仓颉 Skill 项目
+# 乔治·阿克洛夫、罗伯特·席勒《钓愚：操纵与欺骗的经济学》· 仓颉 Skill 项目
 
-- 源稿：`阿克洛夫、席勒《钓愚：操纵与欺骗的经济学》.md`（名著简牍 · 经济学与金融卷）
-- 编号：`p003`
-- 作者：乔治·阿克洛夫、罗伯特·席勒
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原著锚点转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 边界提示：本册卡片把原著论证与其当代迁移分开；涉及投资、信贷、政策实务的步骤只是分析框架，不构成建议。
-- 蒸馏日期：2026-12-24
+- 编号：P003
+- 作者：George A. Akerlof、Robert J. Shiller
+- 原著：*Phishing for Phools: The Economics of Manipulation and Deception*
+- 初版：Princeton University Press, 2015，288页，ISBN 978-0-691-16831-9
+- 本轮主要文本：Princeton University Press官方导论PDF；出版社书页及JSTOR正式目录作辅助
+- 本轮核心卡片：8
+- 状态：8张核心方法卡已重蒸馏；全书文本覆盖限制见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 索引：[SKILL-INDEX.md](SKILL-INDEX.md)
+- 项目级分析工具：[EDITORIAL-FRAMEWORK.md](EDITORIAL-FRAMEWORK.md)
+- 方法纪律：区分作者核心理论、书中案例、当代操作化和项目自建防护协议；不把所有不喜欢的交易都称为钓愚。
