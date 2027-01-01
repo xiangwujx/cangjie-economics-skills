@@ -7,7 +7,7 @@ source_chapter: 第三篇第六章
 tags: [marshall, economics, microeconomics, economic-method, cangjie]
 ---
 
-#用消费者租（Consumers’ Rent，后称消费者剩余）估计支付意愿与实际支出的差额
+# 用消费者租（Consumers’ Rent，后称消费者剩余）估计支付意愿与实际支出的差额
 
 ## R — 原著依据
 
